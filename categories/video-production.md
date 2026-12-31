@@ -89,8 +89,8 @@ Official SeedVR2 Video Upscaler for ComfyUI
 | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | application | The swiss army knife of lossless video/audio editing | 47845 | GPL-2.0 | 71 | B |
 | [Zulko/moviepy](https://github.com/Zulko/moviepy) | library | Video editing with Python | 15476 | MIT | 71 | B |
 | [hzwer/ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | research | ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation | 5841 | MIT | 71 | B |
-| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | application | A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II,… | 23360 | AGPL-3.0 | 70 | B |
-| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | library | Wan: Open and Advanced Large-Scale Video Generative Models | 21761 | Apache-2.0 | 70 | B |
+| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | application | A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II,… | 23361 | AGPL-3.0 | 70 | B |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | library | Wan: Open and Advanced Large-Scale Video Generative Models | 21763 | Apache-2.0 | 70 | B |
 
 <details>
 <summary>Lightricks/LTX-Video · B</summary>

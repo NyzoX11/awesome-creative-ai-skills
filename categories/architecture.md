@@ -4,7 +4,7 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1207 | MIT | 79 | B |
+| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1208 | MIT | 79 | B |
 | [GenOrca/unreal-mcp](https://github.com/GenOrca/unreal-mcp) | mcp-server | Unreal Engine MCP Server: Control UE5 with Claude AI Agents. Supports Python and C++ for custom tool… | 155 | Apache-2.0 | 79 | B |
 | [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | skill | A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every… | 610 | MIT | 77 | B |
 | [Bochyn/LiDAR-to-CAD](https://github.com/Bochyn/LiDAR-to-CAD) | skill | An AI agent skill for interior LiDAR scans. Align a floor plan with a point cloud, review measurements, and… | 149 | MIT | 75 | B |

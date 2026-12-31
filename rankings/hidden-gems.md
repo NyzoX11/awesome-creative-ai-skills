@@ -7,7 +7,7 @@
 | [playcanvas/splat-transform](https://github.com/playcanvas/splat-transform) | library | CLI tool and library for 3D Gaussian splat processing and conversion | 1494 | MIT | 79 | B |
 | [mearashadowfax/ScrewFast](https://github.com/mearashadowfax/ScrewFast) | template | Open-source Astro website template with sleek, customizable TailwindCSS components | 1464 | MIT | 79 | B |
 | [eugeneware/ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) | library | ffmpeg static binaries for Mac OSX and Linux and Windows | 1420 | GPL-3.0 | 79 | B |
-| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1207 | MIT | 79 | B |
+| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1208 | MIT | 79 | B |
 | [AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) | skill | Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a… | 658 | MIT | 79 | B |
 | [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | skill | 39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every… | 580 | MIT | 79 | B |
 | [GenOrca/unreal-mcp](https://github.com/GenOrca/unreal-mcp) | mcp-server | Unreal Engine MCP Server: Control UE5 with Claude AI Agents. Supports Python and C++ for custom tool… | 155 | Apache-2.0 | 79 | B |

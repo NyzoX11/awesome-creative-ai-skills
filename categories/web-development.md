@@ -4,7 +4,7 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | mcp-server | Chrome DevTools for coding agents | 65055 | BSD-3-Clause | 79 | B |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | mcp-server | Chrome DevTools for coding agents | 65057 | BSD-3-Clause | 79 | B |
 | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | skill | Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. | 3386 | MIT | 74 | B |
 
 <details>
@@ -45,14 +45,14 @@ Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | library | Accessibility engine for automated Web UI testing | 8107 | MPL-2.0 | 83 | A |
+| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | library | Accessibility engine for automated Web UI testing | 8108 | MPL-2.0 | 83 | A |
 | [pa11y/pa11y](https://github.com/pa11y/pa11y) | library | Pa11y is your automated accessibility testing pal | 4622 | LGPL-3.0 | 83 | A |
 | [garmeeh/next-seo](https://github.com/garmeeh/next-seo) | library | Next SEO is a plug in that makes managing your SEO easier in Next.js projects. | 8555 | MIT | 82 | A |
 | [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals) | library | Essential metrics for a healthy site. | 8733 | Apache-2.0 | 81 | A |
 | [lovell/sharp](https://github.com/lovell/sharp) | library | High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF… | 32976 | Apache-2.0 | 80 | A |
 | [mearashadowfax/ScrewFast](https://github.com/mearashadowfax/ScrewFast) | template | Open-source Astro website template with sleek, customizable TailwindCSS components | 1464 | MIT | 79 | B |
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | library | Composable, accessible components with thoughtful defaults. Build your own component library with code you… | 132150 | MIT | 76 | B |
-| [withastro/astro](https://github.com/withastro/astro) | library | The web framework for content-driven websites. | 65097 | unknown | 76 | B |
+| [withastro/astro](https://github.com/withastro/astro) | library | The web framework for content-driven websites. | 65098 | unknown | 76 | B |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | library | A utility-first CSS framework for rapid UI development. | 99404 | MIT | 70 | B |
 
 <details>

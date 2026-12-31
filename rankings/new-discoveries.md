@@ -2,13 +2,13 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | library | Smooth scroll as it should be | 18120 | MIT | 90 | S |
+| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | library | Smooth scroll as it should be | 18121 | MIT | 90 | S |
 | [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | mcp-server | MCP server to provide Figma layout information to AI coding agents like Cursor | 16519 | MIT | 88 | A |
 | [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | library | 📬 Postprocessing for react-three-fiber | 2045 | MIT | 86 | A |
-| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | mcp-server | Blender MCP, in Rust. 20x faster tool calls. | 1856 | Apache-2.0 | 85 | A |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | mcp-server | Blender MCP, in Rust. 20x faster tool calls. | 1857 | Apache-2.0 | 85 | A |
 | [yomotsu/camera-controls](https://github.com/yomotsu/camera-controls) | library | A camera control for three.js, similar to THREE.OrbitControls yet supports smooth transitions and more… | 2516 | MIT | 84 | A |
 | [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) | library | An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | 1230 | MIT | 84 | A |
-| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | library | Accessibility engine for automated Web UI testing | 8107 | MPL-2.0 | 83 | A |
+| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | library | Accessibility engine for automated Web UI testing | 8108 | MPL-2.0 | 83 | A |
 | [pa11y/pa11y](https://github.com/pa11y/pa11y) | library | Pa11y is your automated accessibility testing pal | 4622 | LGPL-3.0 | 83 | A |
 | [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | application | Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes.… | 4397 | MIT | 83 | A |
 | [garmeeh/next-seo](https://github.com/garmeeh/next-seo) | library | Next SEO is a plug in that makes managing your SEO easier in Next.js projects. | 8555 | MIT | 82 | A |
@@ -17,7 +17,7 @@
 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | skill | A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react,… | 1855 | MIT | 81 | A |
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | mcp-server | Playwright MCP server | 41717 | Apache-2.0 | 80 | A |
 | [lovell/sharp](https://github.com/lovell/sharp) | library | High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF… | 32976 | Apache-2.0 | 80 | A |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | skill | Cinematic launch films and motion design from code, directed by your coding agent. | 16807 | MIT | 80 | A |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | skill | Cinematic launch films and motion design from code, directed by your coding agent. | 16811 | MIT | 80 | A |
 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | skill | Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor:… | 8634 | MIT | 80 | A |
 | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | skill | An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and… | 6841 | MIT | 80 | A |
 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | skill | Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation… | 5353 | MIT | 80 | A |
@@ -25,18 +25,18 @@
 | [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | library | glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. | 2269 | MIT | 80 | A |
 | [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | library | Three.quarks is a general purpose particle system / VFX engine for three.js | 1648 | MIT | 80 | A |
 | [carson-katri/geometry-script](https://github.com/carson-katri/geometry-script) | plugin | A scripting API for Blender's Geometry Nodes | 405 | GPL-3.0 | 80 | A |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | skill | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit,… | 134565 | Apache-2.0 | 79 | B |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | mcp-server | Chrome DevTools for coding agents | 65055 | BSD-3-Clause | 79 | B |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | skill | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | 35926 | CC-BY-4.0 | 79 | B |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | skill | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit,… | 134573 | Apache-2.0 | 79 | B |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | mcp-server | Chrome DevTools for coding agents | 65057 | BSD-3-Clause | 79 | B |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | skill | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | 35928 | CC-BY-4.0 | 79 | B |
 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | library | 🇨🇭 A React renderer for Three.js | 34826 | MIT | 79 | B |
 | [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | library | Official repository for LTX-Video | 11925 | Apache-2.0 | 79 | B |
-| [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) | collection | 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app MCP… | 8262 | CC0-1.0 | 79 | B |
+| [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) | collection | 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app MCP… | 8263 | CC0-1.0 | 79 | B |
 | [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | skill | Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer… | 4111 | MIT | 79 | B |
 | [motiondivision/motion-vue](https://github.com/motiondivision/motion-vue) | library | Motion for Vue | 2242 | MIT | 79 | B |
 | [playcanvas/splat-transform](https://github.com/playcanvas/splat-transform) | library | CLI tool and library for 3D Gaussian splat processing and conversion | 1494 | MIT | 79 | B |
 | [mearashadowfax/ScrewFast](https://github.com/mearashadowfax/ScrewFast) | template | Open-source Astro website template with sleek, customizable TailwindCSS components | 1464 | MIT | 79 | B |
 | [eugeneware/ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) | library | ffmpeg static binaries for Mac OSX and Linux and Windows | 1420 | GPL-3.0 | 79 | B |
-| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1207 | MIT | 79 | B |
+| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1208 | MIT | 79 | B |
 | [AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) | skill | Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a… | 658 | MIT | 79 | B |
 | [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | skill | 39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every… | 580 | MIT | 79 | B |
 | [GenOrca/unreal-mcp](https://github.com/GenOrca/unreal-mcp) | mcp-server | Unreal Engine MCP Server: Control UE5 with Claude AI Agents. Supports Python and C++ for custom tool… | 155 | Apache-2.0 | 79 | B |
@@ -66,13 +66,13 @@
 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | library | Composable, accessible components with thoughtful defaults. Build your own component library with code you… | 132150 | MIT | 76 | B |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | skill | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54… | 84973 | MIT | 76 | B |
 | [upstash/context7](https://github.com/upstash/context7) | mcp-server | Context7 Platform -- Up-to-date docs for AI agents | 67210 | MIT | 76 | B |
-| [withastro/astro](https://github.com/withastro/astro) | library | The web framework for content-driven websites. | 65097 | unknown | 76 | B |
-| [motiondivision/motion](https://github.com/motiondivision/motion) | library | A modern animation library for React and JavaScript | 37991 | MIT | 76 | B |
+| [withastro/astro](https://github.com/withastro/astro) | library | The web framework for content-driven websites. | 65098 | unknown | 76 | B |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | library | A modern animation library for React and JavaScript | 37992 | MIT | 76 | B |
 | [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) | mcp-server | MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties)… | 1485 | MIT | 76 | B |
 | [charmlinn/blueprint3d-modern](https://github.com/charmlinn/blueprint3d-modern) | library | A modern TypeScript-based rewrite of blueprint3d — faster, cleaner, and actively maintained. | 166 | MIT | 76 | B |
-| [greensock/GSAP](https://github.com/greensock/GSAP) | library | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.… | 33496 | unknown | 75 | B |
-| [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | skill | unknown | 5917 | MIT | 75 | B |
-| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | skill | Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic,… | 4737 | MIT | 75 | B |
+| [greensock/GSAP](https://github.com/greensock/GSAP) | library | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.… | 33497 | unknown | 75 | B |
+| [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | skill | unknown | 5918 | MIT | 75 | B |
+| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | skill | Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic,… | 4738 | MIT | 75 | B |
 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | skill | Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel… | 1448 | MIT | 75 | B |
 | [Fannovel16/ComfyUI-Frame-Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | plugin | A custom node set for Video Frame Interpolation in ComfyUI. | 1114 | MIT | 75 | B |
 | [grebtsew/FloorplanToBlender3d](https://github.com/grebtsew/FloorplanToBlender3d) | library | Create 3d rooms in blender from floorplans. | 656 | GPL-3.0 | 75 | B |
@@ -95,7 +95,7 @@
 | [uxKero/anydesign](https://github.com/uxKero/anydesign) | skill | Claude skill that analyzes images, websites, and Figma files and generates a structured design.md with token… | 272 | MIT | 73 | B |
 | [Show2Instruct/ifc-bonsai-mcp](https://github.com/Show2Instruct/ifc-bonsai-mcp) | mcp-server | An MCP server that connects LLMs to IFC-based BIM workflows in Blender using the Bonsai add-on. | 76 | MIT | 73 | B |
 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | library | JavaScript 3D Library. | 123657 | MIT | 72 | B |
-| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | skill | AI video skill for Claude Code Codex — cinematic, editable product promos with Remotion: 124 shot recipe… | 30135 | Apache-2.0 | 72 | B |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | skill | AI video skill for Claude Code Codex — cinematic, editable product promos with Remotion: 124 shot recipe… | 30136 | Apache-2.0 | 72 | B |
 | [ArthurBrussee/brush](https://github.com/ArthurBrussee/brush) | application | 3D Reconstruction for all | 5633 | Apache-2.0 | 72 | B |
 | [midrender/revideo](https://github.com/midrender/revideo) | library | Create Videos with Code | 4322 | MIT | 72 | B |
 | [danielpetho/fancy](https://github.com/danielpetho/fancy) | library | unknown | 3404 | MIT | 72 | B |
@@ -104,7 +104,7 @@
 | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | application | The swiss army knife of lossless video/audio editing | 47845 | GPL-2.0 | 71 | B |
 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | skill | Huashu Design 3.4 · 在 agent 里打一句话,拿回能交付的设计:网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 ·… | 33101 | MIT | 71 | B |
 | [pascalorg/editor](https://github.com/pascalorg/editor) | application | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. | 27141 | MIT | 71 | B |
-| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | skill | Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js… | 24399 | Apache-2.0 | 71 | B |
+| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | skill | Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js… | 24402 | Apache-2.0 | 71 | B |
 | [Zulko/moviepy](https://github.com/Zulko/moviepy) | library | Video editing with Python | 15476 | MIT | 71 | B |
 | [hzwer/ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | research | ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation | 5841 | MIT | 71 | B |
 | [sparkjsdev/spark](https://github.com/sparkjsdev/spark) | library | :sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js | 4283 | MIT | 71 | B |
@@ -113,12 +113,12 @@
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skill | Production-grade engineering skills for AI coding agents. | 127691 | MIT | 70 | B |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | application | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or… | 117544 | Apache-2.0 | 70 | B |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | library | A utility-first CSS framework for rapid UI development. | 99404 | MIT | 70 | B |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | mcp-server | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender… | 42864 | GPL-3.0 | 70 | B |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | mcp-server | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender… | 42867 | GPL-3.0 | 70 | B |
 | [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) | application | Community-built comprehensive 2D content creation appplication for graphic design, digital art, and… | 28507 | Apache-2.0 | 70 | B |
-| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | application | A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II,… | 23360 | AGPL-3.0 | 70 | B |
-| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | library | Wan: Open and Advanced Large-Scale Video Generative Models | 21761 | Apache-2.0 | 70 | B |
-| [playcanvas/engine](https://github.com/playcanvas/engine) | library | Open-source web graphics engine built on WebGPU and WebGL2 | 17690 | MIT | 70 | B |
-| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | skill | 94 specialist Blender skills for Cursor, Claude Code, Kiro Codex - MCP-powered production pipeline from… | 10506 | MIT | 70 | B |
+| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | application | A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II,… | 23361 | AGPL-3.0 | 70 | B |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | library | Wan: Open and Advanced Large-Scale Video Generative Models | 21763 | Apache-2.0 | 70 | B |
+| [playcanvas/engine](https://github.com/playcanvas/engine) | library | Open-source web graphics engine built on WebGPU and WebGL2 | 17691 | MIT | 70 | B |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | skill | 94 specialist Blender skills for Cursor, Claude Code, Kiro Codex - MCP-powered production pipeline from… | 10508 | MIT | 70 | B |
 | [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | library | LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed… | 3753 | unknown | 70 | B |
 | [nutti/fake-bpy-module](https://github.com/nutti/fake-bpy-module) | library | Fake Blender Python API module collection for the code completion. | 1842 | MIT | 70 | B |
 | [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) | skill | Floor plans your AI can write, and you can check. ArchLang turns a short text file into a floor plan with… | 493 | MIT | 70 | B |
