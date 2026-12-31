@@ -14,7 +14,7 @@ Nothing listed yet.
 | [nvpro-samples/vk\_gaussian\_splatting](https://github.com/nvpro-samples/vk_gaussian_splatting) | application | Advanced viewer implementing several rendering methods for 3D gaussians using Vulkan API | 540 | Apache-2.0 | 73 | B |
 | [ArthurBrussee/brush](https://github.com/ArthurBrussee/brush) | application | 3D Reconstruction for all | 5633 | Apache-2.0 | 72 | B |
 | [nianticlabs/spz](https://github.com/nianticlabs/spz) | library | File format for 3D Gaussian splats. About 10x smaller than the PLY equivalent with virtually no perceptible… | 964 | MIT | 72 | B |
-| [sparkjsdev/spark](https://github.com/sparkjsdev/spark) | library | :sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js | 4282 | MIT | 71 | B |
+| [sparkjsdev/spark](https://github.com/sparkjsdev/spark) | library | :sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js | 4283 | MIT | 71 | B |
 | [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat) | application | A local desktop app that turns videos and images into 3D Gaussian Splats in one click. | 3019 | Apache-2.0 | 71 | B |
 
 <details>

@@ -7,9 +7,9 @@
 | [playcanvas/splat-transform](https://github.com/playcanvas/splat-transform) | library | CLI tool and library for 3D Gaussian splat processing and conversion | 1494 | MIT | 79 | B |
 | [mearashadowfax/ScrewFast](https://github.com/mearashadowfax/ScrewFast) | template | Open-source Astro website template with sleek, customizable TailwindCSS components | 1464 | MIT | 79 | B |
 | [eugeneware/ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) | library | ffmpeg static binaries for Mac OSX and Linux and Windows | 1420 | GPL-3.0 | 79 | B |
-| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1206 | MIT | 79 | B |
+| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1207 | MIT | 79 | B |
 | [AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) | skill | Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a… | 658 | MIT | 79 | B |
-| [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | skill | 39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every… | 579 | MIT | 79 | B |
+| [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | skill | 39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every… | 580 | MIT | 79 | B |
 | [GenOrca/unreal-mcp](https://github.com/GenOrca/unreal-mcp) | mcp-server | Unreal Engine MCP Server: Control UE5 with Claude AI Agents. Supports Python and C++ for custom tool… | 155 | Apache-2.0 | 79 | B |
 | [FarazzShaikh/THREE-CustomShaderMaterial](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) | library | 🧩 Extend Three.js standard materials with your own shaders | 1395 | MIT | 78 | B |
 | [Gamote/lottie-react](https://github.com/Gamote/lottie-react) | library | Lottie animations in React: one component for the easy path, the whole engine when you need control. | 971 | MIT | 78 | B |
@@ -18,9 +18,9 @@
 | [SBCV/Blender-Addon-Photogrammetry-Importer](https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer) | plugin | Addon to import different photogrammetry formats into Blender | 1398 | MIT | 77 | B |
 | [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | library | More practical frame interpolation approach. | 1120 | MIT | 77 | B |
 | [howseen-ai/claude-motion-design](https://github.com/howseen-ai/claude-motion-design) | skill | A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects,… | 993 | MIT | 77 | B |
-| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | skill | A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every… | 609 | MIT | 77 | B |
-| [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright) | mcp-server | MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local… | 304 | MIT | 77 | B |
-| [laurent512/opencalque](https://github.com/laurent512/opencalque) | application | Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for… | 212 | MIT | 77 | B |
+| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | skill | A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every… | 610 | MIT | 77 | B |
+| [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright) | mcp-server | MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local… | 306 | MIT | 77 | B |
+| [laurent512/opencalque](https://github.com/laurent512/opencalque) | application | Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for… | 213 | MIT | 77 | B |
 | [charlesdove977/re-walkthrough-pro](https://github.com/charlesdove977/re-walkthrough-pro) | skill | Claude Code skill: turn a Zillow listing into a cinematic room-by-room walkthrough video (Apify → Higgsfield… | 199 | MIT | 77 | B |
 | [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) | mcp-server | MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties)… | 1485 | MIT | 76 | B |
 | [charmlinn/blueprint3d-modern](https://github.com/charmlinn/blueprint3d-modern) | library | A modern TypeScript-based rewrite of blueprint3d — faster, cleaner, and actively maintained. | 166 | MIT | 76 | B |

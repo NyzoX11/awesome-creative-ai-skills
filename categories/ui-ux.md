@@ -4,9 +4,9 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | mcp-server | MCP server to provide Figma layout information to AI coding agents like Cursor | 16520 | MIT | 88 | A |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | skill | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit,… | 134542 | Apache-2.0 | 79 | B |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | skill | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | 35911 | CC-BY-4.0 | 79 | B |
+| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | mcp-server | MCP server to provide Figma layout information to AI coding agents like Cursor | 16519 | MIT | 88 | A |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | skill | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit,… | 134565 | Apache-2.0 | 79 | B |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | skill | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | 35926 | CC-BY-4.0 | 79 | B |
 | [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp) | mcp-server | Your design system as an API. Connect AI to Figma for extraction, creation, and debugging. | 3770 | MIT | 78 | B |
 | [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | mcp-server | Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code,… | 7342 | ISC | 77 | B |
 | [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | mcp-server | TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to… | 7189 | MIT | 77 | B |

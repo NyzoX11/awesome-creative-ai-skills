@@ -1,6 +1,6 @@
 {
   "count": 121,
-  "generatedAt": "2026-12-31T17:31:31.648Z",
+  "generatedAt": "2026-12-31T17:36:21.625Z",
   "resources": [
     {
       "author": "darkroomengineering",
@@ -44,7 +44,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 18118,
+      "stars": 18120,
       "technologies": [
         "TypeScript",
         "react",
@@ -100,7 +100,7 @@
         "web-development",
         "ai-skills"
       ],
-      "stars": 16520,
+      "stars": 16519,
       "technologies": [
         "TypeScript",
         "typescript",
@@ -271,7 +271,7 @@
       "secondaryCategories": [
         "real-estate-video"
       ],
-      "stars": 2515,
+      "stars": 2516,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -462,7 +462,7 @@
       "example": "Compare a client site with its brand guide",
       "hardware": "unknown",
       "kind": "application",
-      "lastUpdate": "2026-12-31T16:15:48Z",
+      "lastUpdate": "2026-12-31T16:37:56Z",
       "license": "MIT",
       "limitations": [
         "Do not copy a protected identity",
@@ -597,7 +597,7 @@
         "utility": 17
       },
       "secondaryCategories": [],
-      "stars": 32941,
+      "stars": 32942,
       "technologies": [
         "Python",
         "video",
@@ -697,7 +697,7 @@
         "web-development",
         "ai-skills"
       ],
-      "stars": 1854,
+      "stars": 1855,
       "technologies": [
         "TypeScript",
         "svg animation",
@@ -751,7 +751,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 41716,
+      "stars": 41717,
       "technologies": [
         "TypeScript",
         "mcp server",
@@ -782,7 +782,7 @@
       "example": "Generate responsive images at build time",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2026-12-29T22:46:53Z",
+      "lastUpdate": "2026-12-31T17:32:05Z",
       "license": "Apache-2.0",
       "limitations": [
         "Installs native binaries",
@@ -856,7 +856,7 @@
         "ai-skills",
         "video-production"
       ],
-      "stars": 16781,
+      "stars": 16807,
       "technologies": [
         "TypeScript",
         "motion design",
@@ -916,7 +916,7 @@
         "architecture",
         "motion-design"
       ],
-      "stars": 8629,
+      "stars": 8634,
       "technologies": [
         "Python",
         "claude code",
@@ -1156,7 +1156,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 2268,
+      "stars": 2269,
       "technologies": [
         "TypeScript",
         "typescript",
@@ -1208,7 +1208,7 @@
       "secondaryCategories": [
         "motion-design"
       ],
-      "stars": 1647,
+      "stars": 1648,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -1320,7 +1320,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 134542,
+      "stars": 134565,
       "technologies": [
         "Rust",
         "agent skills",
@@ -1377,7 +1377,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 65054,
+      "stars": 65055,
       "technologies": [
         "TypeScript",
         "mcp server",
@@ -1428,7 +1428,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 35911,
+      "stars": 35926,
       "technologies": [
         "JavaScript",
         "claude skill"
@@ -1480,7 +1480,7 @@
         "web-development",
         "motion-design"
       ],
-      "stars": 34825,
+      "stars": 34826,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -1593,7 +1593,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 8261,
+      "stars": 8262,
       "technologies": [
         "TypeScript",
         "blender",
@@ -1656,7 +1656,7 @@
         "ai-skills",
         "video-production"
       ],
-      "stars": 4110,
+      "stars": 4111,
       "technologies": [
         "HTML",
         "motion graphics",
@@ -1931,7 +1931,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 1206,
+      "stars": 1207,
       "technologies": [
         "C++",
         "unreal engine",
@@ -2048,7 +2048,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 579,
+      "stars": 580,
       "technologies": [
         "TypeScript",
         "motion graphics",
@@ -2156,7 +2156,7 @@
       "secondaryCategories": [
         "motion-design"
       ],
-      "stars": 20799,
+      "stars": 20804,
       "technologies": [
         "gsap",
         "animation",
@@ -2257,7 +2257,7 @@
         "utility": 15
       },
       "secondaryCategories": [],
-      "stars": 5093,
+      "stars": 5094,
       "technologies": [
         "HTML",
         "ffmpeg",
@@ -2369,7 +2369,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 1624,
+      "stars": 1626,
       "technologies": [
         "GLSL",
         "webgl",
@@ -2809,7 +2809,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 17308,
+      "stars": 17309,
       "technologies": [
         "JavaScript",
         "node",
@@ -3192,7 +3192,7 @@
         "blender",
         "ai-skills"
       ],
-      "stars": 609,
+      "stars": 610,
       "technologies": [
         "Python",
         "blender",
@@ -3250,7 +3250,7 @@
         "ai-skills",
         "photorealism"
       ],
-      "stars": 304,
+      "stars": 306,
       "technologies": [
         "Python",
         "blender",
@@ -3316,7 +3316,7 @@
         "web-development",
         "ui-ux"
       ],
-      "stars": 212,
+      "stars": 213,
       "technologies": [
         "TypeScript",
         "floor plan",
@@ -3435,7 +3435,7 @@
       "secondaryCategories": [
         "ui-ux"
       ],
-      "stars": 132146,
+      "stars": 132150,
       "technologies": [
         "TypeScript",
         "react",
@@ -3490,7 +3490,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 84965,
+      "stars": 84973,
       "technologies": [
         "HTML",
         "claude code",
@@ -3545,7 +3545,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 67206,
+      "stars": 67210,
       "technologies": [
         "TypeScript",
         "mcp server",
@@ -3575,7 +3575,7 @@
       "example": "Build a studio site or blog",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2026-12-31T16:19:27Z",
+      "lastUpdate": "2026-12-31T16:21:57Z",
       "license": "unknown",
       "limitations": [
         "Large project, only partly read",
@@ -3598,7 +3598,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 65095,
+      "stars": 65097,
       "technologies": [
         "TypeScript",
         "node"
@@ -3650,7 +3650,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 37989,
+      "stars": 37991,
       "technologies": [
         "TypeScript",
         "react",
@@ -3824,7 +3824,7 @@
         "web-development",
         "motion-design"
       ],
-      "stars": 33492,
+      "stars": 33496,
       "technologies": [
         "JavaScript",
         "gsap",
@@ -3874,7 +3874,7 @@
         "utility": 17
       },
       "secondaryCategories": [],
-      "stars": 5914,
+      "stars": 5917,
       "technologies": [
         "threejs",
         "node"
@@ -3929,7 +3929,7 @@
         "immersive-web",
         "ai-skills"
       ],
-      "stars": 4726,
+      "stars": 4737,
       "technologies": [
         "HTML",
         "motion graphics",
@@ -4580,7 +4580,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 3385,
+      "stars": 3386,
       "technologies": [
         "Shell",
         "web performance",
@@ -4924,7 +4924,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 2426,
+      "stars": 2427,
       "technologies": [
         "Python",
         "video",
@@ -5143,7 +5143,7 @@
         "utility": 18
       },
       "secondaryCategories": [],
-      "stars": 123646,
+      "stars": 123657,
       "technologies": [
         "JavaScript",
         "three.js",
@@ -5200,7 +5200,7 @@
         "ai-skills",
         "video-production"
       ],
-      "stars": 30127,
+      "stars": 30135,
       "technologies": [
         "TypeScript",
         "motion design",
@@ -5472,7 +5472,7 @@
       "secondaryCategories": [
         "immersive-web"
       ],
-      "stars": 443,
+      "stars": 444,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -5640,7 +5640,7 @@
         "immersive-web",
         "ai-skills"
       ],
-      "stars": 27137,
+      "stars": 27141,
       "technologies": [
         "TypeScript",
         "floor plan",
@@ -5708,7 +5708,7 @@
         "ai-skills",
         "motion-design"
       ],
-      "stars": 24397,
+      "stars": 24399,
       "technologies": [
         "Python",
         "three.js",
@@ -5875,7 +5875,7 @@
       "secondaryCategories": [
         "immersive-web"
       ],
-      "stars": 4282,
+      "stars": 4283,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -5906,7 +5906,7 @@
       "example": "Film a room and build a local 3D scene",
       "hardware": "CUDA VRAM",
       "kind": "application",
-      "lastUpdate": "2026-12-31T13:54:05Z",
+      "lastUpdate": "2026-12-31T16:26:59Z",
       "license": "Apache-2.0",
       "limitations": [
         "Young project, only partly read",
@@ -6034,7 +6034,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 127686,
+      "stars": 127691,
       "technologies": [
         "JavaScript",
         "claude code",
@@ -6067,7 +6067,7 @@
       "example": "Turn a short script into a captioned clip",
       "hardware": "unknown",
       "kind": "application",
-      "lastUpdate": "2026-12-31T16:17:41Z",
+      "lastUpdate": "2026-12-31T17:15:23Z",
       "license": "Apache-2.0",
       "limitations": [
         "Very large project, only partly read",
@@ -6098,7 +6098,7 @@
         "immersive-web",
         "photorealism"
       ],
-      "stars": 117512,
+      "stars": 117544,
       "technologies": [
         "TypeScript",
         "ffmpeg",
@@ -6163,7 +6163,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 99400,
+      "stars": 99404,
       "technologies": [
         "TypeScript",
         "node"
@@ -6218,7 +6218,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 42853,
+      "stars": 42864,
       "technologies": [
         "Python",
         "blender",
@@ -6272,7 +6272,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 28506,
+      "stars": 28507,
       "technologies": [
         "Rust",
         "motion design",
@@ -6325,7 +6325,7 @@
         "utility": 18
       },
       "secondaryCategories": [],
-      "stars": 23361,
+      "stars": 23360,
       "technologies": [
         "C++",
         "super resolution",
@@ -6377,7 +6377,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 21754,
+      "stars": 21761,
       "technologies": [
         "Python",
         "video generation",
@@ -6434,7 +6434,7 @@
         "photorealism",
         "web-development"
       ],
-      "stars": 17685,
+      "stars": 17690,
       "technologies": [
         "JavaScript",
         "webgl",
@@ -6494,7 +6494,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 10496,
+      "stars": 10506,
       "technologies": [
         "TypeScript",
         "blender",
@@ -6552,7 +6552,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 3752,
+      "stars": 3753,
       "technologies": [
         "GLSL",
         "webgl",

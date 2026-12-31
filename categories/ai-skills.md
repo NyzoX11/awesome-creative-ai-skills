@@ -4,11 +4,11 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | mcp-server | Playwright MCP server | 41716 | Apache-2.0 | 80 | A |
-| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | skill | ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and… | 17308 | MIT | 77 | B |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | skill | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54… | 84965 | MIT | 76 | B |
-| [upstash/context7](https://github.com/upstash/context7) | mcp-server | Context7 Platform -- Up-to-date docs for AI agents | 67206 | MIT | 76 | B |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skill | Production-grade engineering skills for AI coding agents. | 127686 | MIT | 70 | B |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | mcp-server | Playwright MCP server | 41717 | Apache-2.0 | 80 | A |
+| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | skill | ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and… | 17309 | MIT | 77 | B |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | skill | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54… | 84973 | MIT | 76 | B |
+| [upstash/context7](https://github.com/upstash/context7) | mcp-server | Context7 Platform -- Up-to-date docs for AI agents | 67210 | MIT | 76 | B |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skill | Production-grade engineering skills for AI coding agents. | 127691 | MIT | 70 | B |
 
 <details>
 <summary>microsoft/playwright-mcp · A</summary>

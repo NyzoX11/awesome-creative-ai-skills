@@ -4,9 +4,9 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1206 | MIT | 79 | B |
+| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1207 | MIT | 79 | B |
 | [GenOrca/unreal-mcp](https://github.com/GenOrca/unreal-mcp) | mcp-server | Unreal Engine MCP Server: Control UE5 with Claude AI Agents. Supports Python and C++ for custom tool… | 155 | Apache-2.0 | 79 | B |
-| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | skill | A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every… | 609 | MIT | 77 | B |
+| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | skill | A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every… | 610 | MIT | 77 | B |
 | [Bochyn/LiDAR-to-CAD](https://github.com/Bochyn/LiDAR-to-CAD) | skill | An AI agent skill for interior LiDAR scans. Align a floor plan with a point cloud, review measurements, and… | 149 | MIT | 75 | B |
 | [Rumeasiyan/roomsmith](https://github.com/Rumeasiyan/roomsmith) | skill | Open-source AI interior design agent. Turn room photos into scaled floor plans, wall elevations, photoreal… | 59 | MIT | 75 | B |
 | [Show2Instruct/ifc-bonsai-mcp](https://github.com/Show2Instruct/ifc-bonsai-mcp) | mcp-server | An MCP server that connects LLMs to IFC-based BIM workflows in Blender using the Bonsai add-on. | 76 | MIT | 73 | B |
@@ -135,12 +135,12 @@ Floor plans your AI can write, and you can check. ArchLang turns a short text fi
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [laurent512/opencalque](https://github.com/laurent512/opencalque) | application | Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for… | 212 | MIT | 77 | B |
+| [laurent512/opencalque](https://github.com/laurent512/opencalque) | application | Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for… | 213 | MIT | 77 | B |
 | [charmlinn/blueprint3d-modern](https://github.com/charmlinn/blueprint3d-modern) | library | A modern TypeScript-based rewrite of blueprint3d — faster, cleaner, and actively maintained. | 166 | MIT | 76 | B |
 | [grebtsew/FloorplanToBlender3d](https://github.com/grebtsew/FloorplanToBlender3d) | library | Create 3d rooms in blender from floorplans. | 656 | GPL-3.0 | 75 | B |
 | [mehanix/arcada](https://github.com/mehanix/arcada) | application | 📐 react pixi.js interior design software / floor plan creator | 447 | Apache-2.0 | 75 | B |
-| [laanlabs/openPlan3D](https://github.com/laanlabs/openPlan3D) | application | Open source 2D/3D floor plan editor built with SvelteKit and Three.js | 443 | MIT | 72 | B |
-| [pascalorg/editor](https://github.com/pascalorg/editor) | application | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. | 27137 | MIT | 71 | B |
+| [laanlabs/openPlan3D](https://github.com/laanlabs/openPlan3D) | application | Open source 2D/3D floor plan editor built with SvelteKit and Three.js | 444 | MIT | 72 | B |
+| [pascalorg/editor](https://github.com/pascalorg/editor) | application | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. | 27141 | MIT | 71 | B |
 
 <details>
 <summary>laurent512/opencalque · B</summary>

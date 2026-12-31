@@ -4,8 +4,8 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | mcp-server | Chrome DevTools for coding agents | 65054 | BSD-3-Clause | 79 | B |
-| [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | skill | Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. | 3385 | MIT | 74 | B |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | mcp-server | Chrome DevTools for coding agents | 65055 | BSD-3-Clause | 79 | B |
+| [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | skill | Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. | 3386 | MIT | 74 | B |
 
 <details>
 <summary>ChromeDevTools/chrome-devtools-mcp · B</summary>
@@ -51,9 +51,9 @@ Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
 | [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals) | library | Essential metrics for a healthy site. | 8733 | Apache-2.0 | 81 | A |
 | [lovell/sharp](https://github.com/lovell/sharp) | library | High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF… | 32976 | Apache-2.0 | 80 | A |
 | [mearashadowfax/ScrewFast](https://github.com/mearashadowfax/ScrewFast) | template | Open-source Astro website template with sleek, customizable TailwindCSS components | 1464 | MIT | 79 | B |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | library | Composable, accessible components with thoughtful defaults. Build your own component library with code you… | 132146 | MIT | 76 | B |
-| [withastro/astro](https://github.com/withastro/astro) | library | The web framework for content-driven websites. | 65095 | unknown | 76 | B |
-| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | library | A utility-first CSS framework for rapid UI development. | 99400 | MIT | 70 | B |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | library | Composable, accessible components with thoughtful defaults. Build your own component library with code you… | 132150 | MIT | 76 | B |
+| [withastro/astro](https://github.com/withastro/astro) | library | The web framework for content-driven websites. | 65097 | unknown | 76 | B |
+| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | library | A utility-first CSS framework for rapid UI development. | 99404 | MIT | 70 | B |
 
 <details>
 <summary>dequelabs/axe-core · A</summary>

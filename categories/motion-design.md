@@ -4,17 +4,17 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | skill | A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react,… | 1854 | MIT | 81 | A |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | skill | Cinematic launch films and motion design from code, directed by your coding agent. | 16781 | MIT | 80 | A |
+| [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | skill | A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react,… | 1855 | MIT | 81 | A |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | skill | Cinematic launch films and motion design from code, directed by your coding agent. | 16807 | MIT | 80 | A |
 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | skill | Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation… | 5353 | MIT | 80 | A |
 | [nolangz/pixel2motion](https://github.com/nolangz/pixel2motion) | skill | AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video… | 2848 | MIT | 80 | A |
-| [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | skill | Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer… | 4110 | MIT | 79 | B |
+| [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | skill | Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer… | 4111 | MIT | 79 | B |
 | [AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) | skill | Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a… | 658 | MIT | 79 | B |
-| [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | skill | 39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every… | 579 | MIT | 79 | B |
+| [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | skill | 39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every… | 580 | MIT | 79 | B |
 | [howseen-ai/claude-motion-design](https://github.com/howseen-ai/claude-motion-design) | skill | A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects,… | 993 | MIT | 77 | B |
 | [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) | mcp-server | MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties)… | 1485 | MIT | 76 | B |
-| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | skill | Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic,… | 4726 | MIT | 75 | B |
-| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | skill | AI video skill for Claude Code Codex — cinematic, editable product promos with Remotion: 124 shot recipe… | 30127 | Apache-2.0 | 72 | B |
+| [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | skill | Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic,… | 4737 | MIT | 75 | B |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | skill | AI video skill for Claude Code Codex — cinematic, editable product promos with Remotion: 124 shot recipe… | 30135 | Apache-2.0 | 72 | B |
 | [neonwatty/css-animation-skill](https://github.com/neonwatty/css-animation-skill) | skill | A Claude Code skill that generates self-contained HTML/CSS animations of app features for walkthroughs,… | 19 | MIT | 70 | B |
 
 <details>
@@ -228,12 +228,12 @@ A Claude Code skill that generates self-contained HTML/CSS animations of app fea
 | [Gamote/lottie-react](https://github.com/Gamote/lottie-react) | library | Lottie animations in React: one component for the easy path, the whole engine when you need control. | 971 | MIT | 78 | B |
 | [givemotion/givemotion](https://github.com/givemotion/givemotion) | application | givemotion is a free, open-source (MIT) video engine that lets AI agents like Claude Code, Codex and Cursor… | 635 | MIT | 78 | B |
 | [mojs/mojs](https://github.com/mojs/mojs) | library | The motion graphics toolbelt for the web | 19027 | MIT | 77 | B |
-| [motiondivision/motion](https://github.com/motiondivision/motion) | library | A modern animation library for React and JavaScript | 37989 | MIT | 76 | B |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | library | A modern animation library for React and JavaScript | 37991 | MIT | 76 | B |
 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | library | Render After Effects animations natively on Web, Android and iOS, and React Native. | 33570 | MIT | 74 | B |
 | [LottieFiles/dotlottie-web](https://github.com/LottieFiles/dotlottie-web) | library | High-performance Lottie dotLottie web player powered by Rust + WASM, with React, Vue, Svelte, Solid Web… | 994 | MIT | 74 | B |
 | [midrender/revideo](https://github.com/midrender/revideo) | library | Create Videos with Code | 4322 | MIT | 72 | B |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | application | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or… | 117512 | Apache-2.0 | 70 | B |
-| [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) | application | Community-built comprehensive 2D content creation appplication for graphic design, digital art, and… | 28506 | Apache-2.0 | 70 | B |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | application | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or… | 117544 | Apache-2.0 | 70 | B |
+| [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) | application | Community-built comprehensive 2D content creation appplication for graphic design, digital art, and… | 28507 | Apache-2.0 | 70 | B |
 
 <details>
 <summary>Gamote/lottie-react · B</summary>
