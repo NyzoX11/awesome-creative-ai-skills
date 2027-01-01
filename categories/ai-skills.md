@@ -4,11 +4,11 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | mcp-server | Playwright MCP server | 41717 | Apache-2.0 | 80 | A |
-| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | skill | ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and… | 17309 | MIT | 77 | B |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | skill | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54… | 84973 | MIT | 76 | B |
-| [upstash/context7](https://github.com/upstash/context7) | mcp-server | Context7 Platform -- Up-to-date docs for AI agents | 67210 | MIT | 76 | B |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skill | Production-grade engineering skills for AI coding agents. | 127691 | MIT | 70 | B |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | mcp-server | Playwright MCP server | 41732 | Apache-2.0 | 80 | A |
+| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | skill | ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and… | 17325 | MIT | 77 | B |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | skill | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54… | 85048 | MIT | 76 | B |
+| [upstash/context7](https://github.com/upstash/context7) | mcp-server | Context7 Platform -- Up-to-date docs for AI agents | 67231 | MIT | 76 | B |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skill | Production-grade engineering skills for AI coding agents. | 127764 | MIT | 70 | B |
 
 <details>
 <summary>microsoft/playwright-mcp · A</summary>
@@ -57,7 +57,7 @@ Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory
 - License: MIT (allowed)
 - Claude Code: native, Codex: native
 - Limitations: Limited coverage: fewer than 25% of relevant files inspected.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f
+- Review: static review only — not executed at d11bed3ec1e1da14d7c35999b493090a4f28f69a
 
 </details>
 

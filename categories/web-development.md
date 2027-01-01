@@ -4,7 +4,7 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | mcp-server | Chrome DevTools for coding agents | 65057 | BSD-3-Clause | 79 | B |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | mcp-server | Chrome DevTools for coding agents | 65083 | BSD-3-Clause | 79 | B |
 | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | skill | Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals. | 3386 | MIT | 74 | B |
 
 <details>
@@ -48,12 +48,12 @@ Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
 | [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | library | Accessibility engine for automated Web UI testing | 8108 | MPL-2.0 | 83 | A |
 | [pa11y/pa11y](https://github.com/pa11y/pa11y) | library | Pa11y is your automated accessibility testing pal | 4622 | LGPL-3.0 | 83 | A |
 | [garmeeh/next-seo](https://github.com/garmeeh/next-seo) | library | Next SEO is a plug in that makes managing your SEO easier in Next.js projects. | 8555 | MIT | 82 | A |
-| [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals) | library | Essential metrics for a healthy site. | 8733 | Apache-2.0 | 81 | A |
-| [lovell/sharp](https://github.com/lovell/sharp) | library | High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF… | 32976 | Apache-2.0 | 80 | A |
-| [mearashadowfax/ScrewFast](https://github.com/mearashadowfax/ScrewFast) | template | Open-source Astro website template with sleek, customizable TailwindCSS components | 1464 | MIT | 79 | B |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | library | Composable, accessible components with thoughtful defaults. Build your own component library with code you… | 132150 | MIT | 76 | B |
-| [withastro/astro](https://github.com/withastro/astro) | library | The web framework for content-driven websites. | 65098 | unknown | 76 | B |
-| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | library | A utility-first CSS framework for rapid UI development. | 99404 | MIT | 70 | B |
+| [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals) | library | Essential metrics for a healthy site. | 8734 | Apache-2.0 | 81 | A |
+| [lovell/sharp](https://github.com/lovell/sharp) | library | High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF… | 32979 | Apache-2.0 | 80 | A |
+| [mearashadowfax/ScrewFast](https://github.com/mearashadowfax/ScrewFast) | template | Open-source Astro website template with sleek, customizable TailwindCSS components | 1465 | MIT | 79 | B |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | library | Composable, accessible components with thoughtful defaults. Build your own component library with code you… | 132202 | MIT | 76 | B |
+| [withastro/astro](https://github.com/withastro/astro) | library | The web framework for content-driven websites. | 65137 | unknown | 76 | B |
+| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | library | A utility-first CSS framework for rapid UI development. | 99442 | MIT | 70 | B |
 
 <details>
 <summary>dequelabs/axe-core · A</summary>
@@ -170,7 +170,7 @@ Composable, accessible components with thoughtful defaults. Build your own compo
 - License: MIT (allowed)
 - Claude Code: native, Codex: native
 - Limitations: Customise the style. Defaults are easy to recognise. Limited coverage: fewer than 25% of relevant files inspected.. File analysis limit reached. Some content was not inspected.. Some files or tree entries were unavailable or truncated.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at 00d00f6a6c64c5854dcfa5be1351d9f00c57383c
+- Review: static review only — not executed at 8e277dbcc3cb2753c3f0354455338f68443e63f8
 
 </details>
 
@@ -187,7 +187,7 @@ The web framework for content-driven websites.
 - License: unknown (to-verify)
 - Claude Code: native, Codex: native
 - Limitations: Large project, only partly read. Limited coverage: fewer than 25% of relevant files inspected.. Executable code in excluded directories was not fully inspected.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at f0e7d0e8957b164d394db50ef9390b44b07f7b4c
+- Review: static review only — not executed at 28d9f3450e121d9a8656df593c9e5519c06ce93e
 
 </details>
 

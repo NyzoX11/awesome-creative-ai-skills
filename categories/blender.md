@@ -4,21 +4,21 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | mcp-server | Blender MCP, in Rust. 20x faster tool calls. | 1857 | Apache-2.0 | 85 | A |
-| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | skill | Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor:… | 8634 | MIT | 80 | A |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | mcp-server | Your blender workflows now faster | 1862 | Apache-2.0 | 85 | A |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | skill | Professional Blender 5.3 skills for AI agents | 8753 | MIT | 80 | A |
 | [carson-katri/geometry-script](https://github.com/carson-katri/geometry-script) | plugin | A scripting API for Blender's Geometry Nodes | 405 | GPL-3.0 | 80 | A |
 | [ranjian0/building\_tools](https://github.com/ranjian0/building_tools) | plugin | Building generation addon for blender | 1575 | MIT | 78 | B |
-| [leomoon-studios/leomoon-lightstudio](https://github.com/leomoon-studios/leomoon-lightstudio) | plugin | Light Studio plugin for Blender | 436 | GPL-3.0 | 78 | B |
+| [leomoon-studios/leomoon-lightstudio](https://github.com/leomoon-studios/leomoon-lightstudio) | plugin | Light Studio plugin for Blender | 437 | GPL-3.0 | 78 | B |
 | [SBCV/Blender-Addon-Photogrammetry-Importer](https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer) | plugin | Addon to import different photogrammetry formats into Blender | 1398 | MIT | 77 | B |
 | [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright) | mcp-server | MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local… | 306 | MIT | 77 | B |
 | [BrendanParmer/NodeToPython](https://github.com/BrendanParmer/NodeToPython) | plugin | Convert Blender node groups to a Python add-on | 369 | GPL-3.0 | 75 | B |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | mcp-server | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender… | 42867 | GPL-3.0 | 70 | B |
-| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | skill | 94 specialist Blender skills for Cursor, Claude Code, Kiro Codex - MCP-powered production pipeline from… | 10508 | MIT | 70 | B |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | mcp-server | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender… | 42988 | GPL-3.0 | 70 | B |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | skill | 94 specialist Blender skills for Cursor, Claude Code, Kiro Codex - MCP-powered production pipeline from… | 10599 | MIT | 70 | B |
 
 <details>
 <summary>EL4CTEO/rust-blender-mcp · A</summary>
 
-Blender MCP, in Rust. 20x faster tool calls.
+Your blender workflows now faster
 
 - Useful for: Fast control of Blender for modelling, materials, animation and rendering
 - Example: Ask the agent to bake a material and render a preview
@@ -28,18 +28,18 @@ Blender MCP, in Rust. 20x faster tool calls.
 - License: Apache-2.0 (allowed)
 - Claude Code: via-mcp, Codex: via-mcp
 - Limitations: An agent that controls Blender can run code. Work on copies. File analysis limit reached. Some content was not inspected.. Some files or tree entries were unavailable or truncated.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at 531d46893ca0fafb81dd072b60ead4795e48c072
+- Review: static review only — not executed at bac19e50959db362d1cdb0ff9f4b9b37e8fd2c51
 
 </details>
 
 <details>
 <summary>EL4CTEO/blender-skills · A</summary>
 
-Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+Professional Blender 5.3 skills for AI agents
 
 - Useful for: Teach an agent current Blender 5.2 and 5.3 workflows, with headless tools
 - Example: Ask for a scene that is rendered and checked without opening the interface
-- Technology: Python, claude code, agent skills, codex, blender, bpy, pbr, unreal engine, animation, node, python, unreal
+- Technology: Python, claude code, agent skills, codex, blender, bpy, pbr, unreal engine, node, python, unreal
 - Hardware: 6 GB VRAM
 - Costs: unknown
 - License: MIT (allowed)
@@ -189,8 +189,8 @@ Community plugin to control Blender 3D with any LLM of your choice. Not affiliat
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) | collection | 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app MCP… | 8263 | CC0-1.0 | 79 | B |
-| [ptrvilya/blendify](https://github.com/ptrvilya/blendify) | library | Lightweight Python framework that provides a high-level API for creating and rendering scenes with Blender. | 875 | GPL-3.0 | 71 | B |
+| [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) | collection | 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app MCP… | 8271 | CC0-1.0 | 79 | B |
+| [ptrvilya/blendify](https://github.com/ptrvilya/blendify) | library | Lightweight Python framework that provides a high-level API for creating and rendering scenes with Blender. | 876 | GPL-3.0 | 71 | B |
 | [nutti/fake-bpy-module](https://github.com/nutti/fake-bpy-module) | library | Fake Blender Python API module collection for the code completion. | 1842 | MIT | 70 | B |
 
 <details>

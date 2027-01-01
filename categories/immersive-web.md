@@ -4,11 +4,10 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | skill | An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and… | 6841 | MIT | 80 | A |
-| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | skill | Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock… | 20804 | MIT | 78 | B |
-| [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | skill | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start… | 1626 | MIT | 78 | B |
-| [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | skill | unknown | 5918 | MIT | 75 | B |
-| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | skill | Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js… | 24402 | Apache-2.0 | 71 | B |
+| [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | skill | An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and… | 6846 | MIT | 80 | A |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | skill | Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock… | 20860 | MIT | 78 | B |
+| [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | skill | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start… | 1632 | MIT | 78 | B |
+| [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | skill | unknown | 5947 | MIT | 75 | B |
 
 <details>
 <summary>nateherkai/scroll-craft · A</summary>
@@ -78,41 +77,23 @@ unknown
 
 </details>
 
-<details>
-<summary>img2threejs/img2threejs · B</summary>
-
-Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.
-
-- Useful for: Rebuild an object from a reference image as Three.js code
-- Example: Give it a photo of a lamp
-- Technology: Python, three.js, threejs, webgl, typescript, claude code, animation, node, python
-- Hardware: unknown
-- Costs: unknown
-- License: Apache-2.0 (allowed)
-- Claude Code: native, Codex: native
-- Limitations: Approximation from one image, not a scan. Limited coverage: fewer than 25% of relevant files inspected.. Executable code in excluded directories was not fully inspected.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at 6ea58e11068dcc4fd4bb57730e23b32e258f56d9
-
-</details>
-
 ## Libraries, software and other resources
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | library | Smooth scroll as it should be | 18121 | MIT | 90 | S |
-| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | library | 📬 Postprocessing for react-three-fiber | 2045 | MIT | 86 | A |
-| [yomotsu/camera-controls](https://github.com/yomotsu/camera-controls) | library | A camera control for three.js, similar to THREE.OrbitControls yet supports smooth transitions and more… | 2516 | MIT | 84 | A |
-| [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) | library | An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | 1230 | MIT | 84 | A |
-| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | library | glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. | 2269 | MIT | 80 | A |
-| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | library | Three.quarks is a general purpose particle system / VFX engine for three.js | 1648 | MIT | 80 | A |
-| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | library | 🇨🇭 A React renderer for Three.js | 34826 | MIT | 79 | B |
+| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | library | Smooth scroll as it should be | 18127 | MIT | 90 | S |
+| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | library | 📬 Postprocessing for react-three-fiber | 2048 | MIT | 86 | A |
+| [yomotsu/camera-controls](https://github.com/yomotsu/camera-controls) | library | A camera control for three.js, similar to THREE.OrbitControls yet supports smooth transitions and more… | 2531 | MIT | 84 | A |
+| [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) | library | An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | 1231 | MIT | 84 | A |
+| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | library | glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. | 2276 | MIT | 80 | A |
+| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | library | Three.quarks is a general purpose particle system / VFX engine for three.js | 1660 | MIT | 80 | A |
+| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | library | 🇨🇭 A React renderer for Three.js | 34838 | MIT | 79 | B |
 | [FarazzShaikh/THREE-CustomShaderMaterial](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) | library | 🧩 Extend Three.js standard materials with your own shaders | 1395 | MIT | 78 | B |
-| [greensock/GSAP](https://github.com/greensock/GSAP) | library | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.… | 33497 | unknown | 75 | B |
-| [google/model-viewer](https://github.com/google/model-viewer) | library | Easily display interactive 3D models on the web and in AR | 8502 | Apache-2.0 | 74 | B |
+| [greensock/GSAP](https://github.com/greensock/GSAP) | library | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.… | 33527 | unknown | 75 | B |
+| [google/model-viewer](https://github.com/google/model-viewer) | library | Easily display interactive 3D models on the web and in AR | 8503 | Apache-2.0 | 74 | B |
 | [pmndrs/gltfjsx](https://github.com/pmndrs/gltfjsx) | library | 🎮 Turns GLTFs into JSX components | 5911 | MIT | 74 | B |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) | library | JavaScript 3D Library. | 123657 | MIT | 72 | B |
-| [playcanvas/engine](https://github.com/playcanvas/engine) | library | Open-source web graphics engine built on WebGPU and WebGL2 | 17691 | MIT | 70 | B |
-| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | library | LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed… | 3753 | unknown | 70 | B |
+| [playcanvas/engine](https://github.com/playcanvas/engine) | library | Open-source web graphics engine built on WebGPU and WebGL2 | 17702 | MIT | 70 | B |
+| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | library | LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed… | 3774 | unknown | 70 | B |
 
 <details>
 <summary>darkroomengineering/lenis · S</summary>
@@ -298,23 +279,6 @@ Easily display interactive 3D models on the web and in AR
 - Claude Code: as-tool, Codex: as-tool
 - Limitations: unknown
 - Review: static review only — not executed at f4fbfa2a19ffa7c05b1a93745da7b4a7abd497f4
-
-</details>
-
-<details>
-<summary>mrdoob/three.js · B</summary>
-
-JavaScript 3D Library.
-
-- Useful for: The base library for 3D on the web
-- Example: Show a building model in the browser
-- Technology: JavaScript, three.js, webgl, webgpu, node
-- Hardware: unknown
-- Costs: unknown
-- License: MIT (allowed)
-- Claude Code: as-tool, Codex: native
-- Limitations: Very large project, only partly read. Limited coverage: fewer than 25% of relevant files inspected.. Executable code in excluded directories was not fully inspected.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at a4b7d83da139eb98d1db64a93deef319751abfc4
 
 </details>
 

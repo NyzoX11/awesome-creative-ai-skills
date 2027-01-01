@@ -5,7 +5,7 @@
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
 | [charlesdove977/re-walkthrough-pro](https://github.com/charlesdove977/re-walkthrough-pro) | skill | Claude Code skill: turn a Zillow listing into a cinematic room-by-room walkthrough video (Apify → Higgsfield… | 199 | MIT | 77 | B |
-| [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | skill | Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel… | 1448 | MIT | 75 | B |
+| [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | skill | Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel… | 1461 | MIT | 75 | B |
 
 <details>
 <summary>charlesdove977/re-walkthrough-pro · B</summary>
@@ -48,7 +48,7 @@ Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RG
 | [BrokenSource/DepthFlow](https://github.com/BrokenSource/DepthFlow) | application | 🌊 Images to 3D parallax videos | 1623 | AGPL-3.0 | 78 | B |
 | [mpetroff/pannellum](https://github.com/mpetroff/pannellum) | library | Pannellum is a lightweight, free, and open source panorama viewer for the web. | 4956 | MIT | 77 | B |
 | [mistic100/Photo-Sphere-Viewer](https://github.com/mistic100/Photo-Sphere-Viewer) | library | A JavaScript library to display 360° sphere panoramas. | 2436 | MIT | 74 | B |
-| [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d) | application | Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video. Photo camera… | 156 | MIT | 74 | B |
+| [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d) | application | Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video. Photo camera… | 157 | MIT | 74 | B |
 
 <details>
 <summary>BrokenSource/DepthFlow · B</summary>
