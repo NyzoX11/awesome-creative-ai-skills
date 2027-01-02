@@ -4,16 +4,16 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | mcp-server | Your blender workflows now faster | 1862 | Apache-2.0 | 85 | A |
-| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | skill | Professional Blender 5.3 skills for AI agents | 8753 | MIT | 80 | A |
-| [carson-katri/geometry-script](https://github.com/carson-katri/geometry-script) | plugin | A scripting API for Blender's Geometry Nodes | 405 | GPL-3.0 | 80 | A |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | mcp-server | Your blender workflows now faster | 2022 | Apache-2.0 | 85 | A |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | skill | Professional Blender 5.3 skills for AI agents | 8912 | MIT | 80 | A |
+| [carson-katri/geometry-script](https://github.com/carson-katri/geometry-script) | plugin | A scripting API for Blender's Geometry Nodes | 406 | GPL-3.0 | 80 | A |
 | [ranjian0/building\_tools](https://github.com/ranjian0/building_tools) | plugin | Building generation addon for blender | 1575 | MIT | 78 | B |
 | [leomoon-studios/leomoon-lightstudio](https://github.com/leomoon-studios/leomoon-lightstudio) | plugin | Light Studio plugin for Blender | 437 | GPL-3.0 | 78 | B |
 | [SBCV/Blender-Addon-Photogrammetry-Importer](https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer) | plugin | Addon to import different photogrammetry formats into Blender | 1398 | MIT | 77 | B |
-| [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright) | mcp-server | MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local… | 306 | MIT | 77 | B |
-| [BrendanParmer/NodeToPython](https://github.com/BrendanParmer/NodeToPython) | plugin | Convert Blender node groups to a Python add-on | 369 | GPL-3.0 | 75 | B |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | mcp-server | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender… | 42988 | GPL-3.0 | 70 | B |
-| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | skill | 94 specialist Blender skills for Cursor, Claude Code, Kiro Codex - MCP-powered production pipeline from… | 10599 | MIT | 70 | B |
+| [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright) | mcp-server | MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local… | 314 | MIT | 77 | B |
+| [BrendanParmer/NodeToPython](https://github.com/BrendanParmer/NodeToPython) | plugin | Convert Blender node groups to a Python add-on | 370 | GPL-3.0 | 75 | B |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | mcp-server | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender… | 43190 | GPL-3.0 | 70 | B |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | skill | 94 specialist Blender skills for Cursor, Claude Code, Kiro Codex - MCP-powered production pipeline from… | 10712 | MIT | 70 | B |
 
 <details>
 <summary>EL4CTEO/rust-blender-mcp · A</summary>
@@ -189,9 +189,9 @@ Community plugin to control Blender 3D with any LLM of your choice. Not affiliat
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) | collection | 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app MCP… | 8271 | CC0-1.0 | 79 | B |
+| [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) | collection | 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app MCP… | 8286 | CC0-1.0 | 79 | B |
 | [ptrvilya/blendify](https://github.com/ptrvilya/blendify) | library | Lightweight Python framework that provides a high-level API for creating and rendering scenes with Blender. | 876 | GPL-3.0 | 71 | B |
-| [nutti/fake-bpy-module](https://github.com/nutti/fake-bpy-module) | library | Fake Blender Python API module collection for the code completion. | 1842 | MIT | 70 | B |
+| [nutti/fake-bpy-module](https://github.com/nutti/fake-bpy-module) | library | Fake Blender Python API module collection for the code completion. | 1845 | MIT | 70 | B |
 
 <details>
 <summary>agmmnn/awesome-blender · B</summary>
@@ -206,7 +206,7 @@ Community plugin to control Blender 3D with any LLM of your choice. Not affiliat
 - License: CC0-1.0 (allowed)
 - Claude Code: native, Codex: native
 - Limitations: Linked projects were not reviewed here. File analysis limit reached. Some content was not inspected.. Some files or tree entries were unavailable or truncated.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at 10fbe3628ea2ae05e7761f3bcbaef4989ad64e3d
+- Review: static review only — not executed at 0fe33ddae1d0ffd8ac7e0f8cedf6bb3a14d6a970
 
 </details>
 

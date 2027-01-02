@@ -4,13 +4,13 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1210 | MIT | 79 | B |
-| [GenOrca/unreal-mcp](https://github.com/GenOrca/unreal-mcp) | mcp-server | Unreal Engine MCP Server: Control UE5 with Claude AI Agents. Supports Python and C++ for custom tool… | 155 | Apache-2.0 | 79 | B |
-| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | skill | A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every… | 612 | MIT | 77 | B |
-| [Bochyn/LiDAR-to-CAD](https://github.com/Bochyn/LiDAR-to-CAD) | skill | An AI agent skill for interior LiDAR scans. Align a floor plan with a point cloud, review measurements, and… | 150 | MIT | 75 | B |
-| [Rumeasiyan/roomsmith](https://github.com/Rumeasiyan/roomsmith) | skill | Open-source AI interior design agent. Turn room photos into scaled floor plans, wall elevations, photoreal… | 59 | MIT | 75 | B |
+| [ChiR24/Unreal\_mcp](https://github.com/ChiR24/Unreal_mcp) | mcp-server | EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9:… | 1211 | MIT | 79 | B |
+| [GenOrca/unreal-mcp](https://github.com/GenOrca/unreal-mcp) | mcp-server | Unreal Engine MCP Server: Control UE5 with Claude AI Agents. Supports Python and C++ for custom tool… | 156 | Apache-2.0 | 79 | B |
+| [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint) | skill | A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every… | 621 | MIT | 77 | B |
+| [Bochyn/LiDAR-to-CAD](https://github.com/Bochyn/LiDAR-to-CAD) | skill | An AI agent skill for interior LiDAR scans. Align a floor plan with a point cloud, review measurements, and… | 152 | MIT | 75 | B |
+| [Rumeasiyan/roomsmith](https://github.com/Rumeasiyan/roomsmith) | skill | Open-source AI interior design agent. Turn room photos into scaled floor plans, wall elevations, photoreal… | 60 | MIT | 75 | B |
 | [Show2Instruct/ifc-bonsai-mcp](https://github.com/Show2Instruct/ifc-bonsai-mcp) | mcp-server | An MCP server that connects LLMs to IFC-based BIM workflows in Blender using the Bonsai add-on. | 76 | MIT | 73 | B |
-| [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) | skill | Floor plans your AI can write, and you can check. ArchLang turns a short text file into a floor plan with… | 496 | MIT | 70 | B |
+| [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) | skill | Floor plans your AI can write, and you can check. ArchLang turns a short text file into a floor plan with… | 497 | MIT | 70 | B |
 
 <details>
 <summary>ChiR24/Unreal_mcp · B</summary>
@@ -127,7 +127,7 @@ Floor plans your AI can write, and you can check. ArchLang turns a short text fi
 - License: MIT (allowed)
 - Claude Code: native, Codex: native
 - Limitations: Early-stage format. Limited coverage: fewer than 25% of relevant files inspected.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at 816533d9efd13166e04091cb01e8aa7dcc42abfa
+- Review: static review only — not executed at 08305a7d954fcd750c43d3030ece6ce04b72dc12
 
 </details>
 
@@ -135,12 +135,12 @@ Floor plans your AI can write, and you can check. ArchLang turns a short text fi
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [laurent512/opencalque](https://github.com/laurent512/opencalque) | application | Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for… | 213 | MIT | 77 | B |
+| [laurent512/opencalque](https://github.com/laurent512/opencalque) | application | Open-source 2D architectural editor with a Figma-like interface, a local CLI, and practical workflows for… | 214 | MIT | 77 | B |
 | [charmlinn/blueprint3d-modern](https://github.com/charmlinn/blueprint3d-modern) | library | A modern TypeScript-based rewrite of blueprint3d — faster, cleaner, and actively maintained. | 166 | MIT | 76 | B |
-| [grebtsew/FloorplanToBlender3d](https://github.com/grebtsew/FloorplanToBlender3d) | library | Create 3d rooms in blender from floorplans. | 657 | GPL-3.0 | 75 | B |
+| [grebtsew/FloorplanToBlender3d](https://github.com/grebtsew/FloorplanToBlender3d) | library | Create 3d rooms in blender from floorplans. | 658 | GPL-3.0 | 75 | B |
 | [mehanix/arcada](https://github.com/mehanix/arcada) | application | 📐 react pixi.js interior design software / floor plan creator | 447 | Apache-2.0 | 75 | B |
-| [laanlabs/openPlan3D](https://github.com/laanlabs/openPlan3D) | application | Open source 2D/3D floor plan editor built with SvelteKit and Three.js | 445 | MIT | 72 | B |
-| [pascalorg/editor](https://github.com/pascalorg/editor) | application | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. | 27153 | MIT | 71 | B |
+| [laanlabs/openPlan3D](https://github.com/laanlabs/openPlan3D) | application | Open source 2D/3D floor plan editor built with SvelteKit and Three.js | 446 | MIT | 72 | B |
+| [pascalorg/editor](https://github.com/pascalorg/editor) | application | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. | 27180 | MIT | 71 | B |
 
 <details>
 <summary>laurent512/opencalque · B</summary>
@@ -155,7 +155,7 @@ Open-source 2D architectural editor with a Figma-like interface, a local CLI, an
 - License: MIT (allowed)
 - Claude Code: native, Codex: native
 - Limitations: 2D only. Limited coverage: fewer than 25% of relevant files inspected.. File analysis limit reached. Some content was not inspected.. Some files or tree entries were unavailable or truncated.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at 03bdbeb1d6641eab9020d40098369f46f9dca4f5
+- Review: static review only — not executed at 682f7f87c52990b96ffba08aee4682dd13547528
 
 </details>
 
@@ -240,6 +240,6 @@ Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, brow
 - License: MIT (allowed)
 - Claude Code: native, Codex: native
 - Limitations: Large project, only partly read. Limited coverage: fewer than 25% of relevant files inspected.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at 11ed667aed7fac2b164424ca14dd398e29005611
+- Review: static review only — not executed at b2908d6a68e509f32ff4409fba392b5987d9de4a
 
 </details>

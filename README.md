@@ -21,16 +21,16 @@ Every entry was read by a static security review at a pinned commit, scored out 
 <!-- BEGIN:top -->
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | library | Smooth scroll as it should be | 18127 | MIT | 90 | S |
-| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | mcp-server | MCP server to provide Figma layout information to AI coding agents like Cursor | 16522 | MIT | 88 | A |
-| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | library | 📬 Postprocessing for react-three-fiber | 2048 | MIT | 86 | A |
-| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | mcp-server | Your blender workflows now faster | 1862 | Apache-2.0 | 85 | A |
-| [yomotsu/camera-controls](https://github.com/yomotsu/camera-controls) | library | A camera control for three.js, similar to THREE.OrbitControls yet supports smooth transitions and more… | 2531 | MIT | 84 | A |
-| [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) | library | An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | 1231 | MIT | 84 | A |
-| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | library | Accessibility engine for automated Web UI testing | 8108 | MPL-2.0 | 83 | A |
-| [pa11y/pa11y](https://github.com/pa11y/pa11y) | library | Pa11y is your automated accessibility testing pal | 4622 | LGPL-3.0 | 83 | A |
-| [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | application | Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes.… | 4402 | MIT | 83 | A |
-| [garmeeh/next-seo](https://github.com/garmeeh/next-seo) | library | Next SEO is a plug in that makes managing your SEO easier in Next.js projects. | 8555 | MIT | 82 | A |
+| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | library | Smooth scroll as it should be | 18142 | MIT | 90 | S |
+| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | mcp-server | MCP server to provide Figma layout information to AI coding agents like Cursor | 16524 | MIT | 88 | A |
+| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | library | 📬 Postprocessing for react-three-fiber | 2054 | MIT | 86 | A |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | mcp-server | Your blender workflows now faster | 2022 | Apache-2.0 | 85 | A |
+| [yomotsu/camera-controls](https://github.com/yomotsu/camera-controls) | library | A camera control for three.js, similar to THREE.OrbitControls yet supports smooth transitions and more… | 2544 | MIT | 84 | A |
+| [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) | library | An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | 1233 | MIT | 84 | A |
+| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | library | Accessibility engine for automated Web UI testing | 8111 | MPL-2.0 | 83 | A |
+| [pa11y/pa11y](https://github.com/pa11y/pa11y) | library | Pa11y is your automated accessibility testing pal | 4623 | LGPL-3.0 | 83 | A |
+| [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | application | Extract the design system from any website in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind… | 4410 | MIT | 83 | A |
+| [garmeeh/next-seo](https://github.com/garmeeh/next-seo) | library | Next SEO is a plug in that makes managing your SEO easier in Next.js projects. | 8556 | MIT | 82 | A |
 <!-- END:top -->
 
 ## Categories

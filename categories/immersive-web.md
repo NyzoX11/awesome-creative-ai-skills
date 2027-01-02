@@ -4,10 +4,10 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | skill | An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and… | 6846 | MIT | 80 | A |
-| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | skill | Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock… | 20860 | MIT | 78 | B |
-| [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | skill | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start… | 1632 | MIT | 78 | B |
-| [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | skill | unknown | 5947 | MIT | 75 | B |
+| [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | skill | An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and… | 6865 | MIT | 80 | A |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | skill | Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock… | 20935 | MIT | 78 | B |
+| [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | skill | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start… | 1649 | MIT | 78 | B |
+| [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | skill | unknown | 5985 | MIT | 75 | B |
 
 <details>
 <summary>nateherkai/scroll-craft · A</summary>
@@ -81,19 +81,19 @@ unknown
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | library | Smooth scroll as it should be | 18127 | MIT | 90 | S |
-| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | library | 📬 Postprocessing for react-three-fiber | 2048 | MIT | 86 | A |
-| [yomotsu/camera-controls](https://github.com/yomotsu/camera-controls) | library | A camera control for three.js, similar to THREE.OrbitControls yet supports smooth transitions and more… | 2531 | MIT | 84 | A |
-| [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) | library | An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | 1231 | MIT | 84 | A |
-| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | library | glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. | 2276 | MIT | 80 | A |
-| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | library | Three.quarks is a general purpose particle system / VFX engine for three.js | 1660 | MIT | 80 | A |
-| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | library | 🇨🇭 A React renderer for Three.js | 34838 | MIT | 79 | B |
-| [FarazzShaikh/THREE-CustomShaderMaterial](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) | library | 🧩 Extend Three.js standard materials with your own shaders | 1395 | MIT | 78 | B |
-| [greensock/GSAP](https://github.com/greensock/GSAP) | library | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.… | 33527 | unknown | 75 | B |
-| [google/model-viewer](https://github.com/google/model-viewer) | library | Easily display interactive 3D models on the web and in AR | 8503 | Apache-2.0 | 74 | B |
-| [pmndrs/gltfjsx](https://github.com/pmndrs/gltfjsx) | library | 🎮 Turns GLTFs into JSX components | 5911 | MIT | 74 | B |
-| [playcanvas/engine](https://github.com/playcanvas/engine) | library | Open-source web graphics engine built on WebGPU and WebGL2 | 17702 | MIT | 70 | B |
-| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | library | LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed… | 3774 | unknown | 70 | B |
+| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | library | Smooth scroll as it should be | 18142 | MIT | 90 | S |
+| [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | library | 📬 Postprocessing for react-three-fiber | 2054 | MIT | 86 | A |
+| [yomotsu/camera-controls](https://github.com/yomotsu/camera-controls) | library | A camera control for three.js, similar to THREE.OrbitControls yet supports smooth transitions and more… | 2544 | MIT | 84 | A |
+| [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) | library | An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | 1233 | MIT | 84 | A |
+| [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | library | glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js. | 2292 | MIT | 80 | A |
+| [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | library | Three.quarks is a general purpose particle system / VFX engine for three.js | 1679 | MIT | 80 | A |
+| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | library | 🇨🇭 A React renderer for Three.js | 34878 | MIT | 79 | B |
+| [FarazzShaikh/THREE-CustomShaderMaterial](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) | library | 🧩 Extend Three.js standard materials with your own shaders | 1398 | MIT | 78 | B |
+| [greensock/GSAP](https://github.com/greensock/GSAP) | library | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.… | 33594 | unknown | 75 | B |
+| [google/model-viewer](https://github.com/google/model-viewer) | library | Easily display interactive 3D models on the web and in AR | 8508 | Apache-2.0 | 74 | B |
+| [pmndrs/gltfjsx](https://github.com/pmndrs/gltfjsx) | library | 🎮 Turns GLTFs into JSX components | 5912 | MIT | 74 | B |
+| [playcanvas/engine](https://github.com/playcanvas/engine) | library | Open-source web graphics engine built on WebGPU and WebGL2 | 17719 | MIT | 70 | B |
+| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | library | LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed… | 3807 | unknown | 70 | B |
 
 <details>
 <summary>darkroomengineering/lenis · S</summary>

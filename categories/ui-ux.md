@@ -4,14 +4,14 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | mcp-server | MCP server to provide Figma layout information to AI coding agents like Cursor | 16522 | MIT | 88 | A |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | skill | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit,… | 134857 | Apache-2.0 | 79 | B |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | skill | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | 36164 | CC-BY-4.0 | 79 | B |
-| [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp) | mcp-server | Your design system as an API. Connect AI to Figma for extraction, creation, and debugging. | 3779 | MIT | 78 | B |
-| [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | mcp-server | Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code,… | 7347 | ISC | 77 | B |
-| [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | mcp-server | TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to… | 7190 | MIT | 77 | B |
+| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | mcp-server | MCP server to provide Figma layout information to AI coding agents like Cursor | 16524 | MIT | 88 | A |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | skill | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit,… | 135271 | Apache-2.0 | 79 | B |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | skill | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | 36460 | CC-BY-4.0 | 79 | B |
+| [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp) | mcp-server | Your design system as an API. Connect AI to Figma for extraction, creation, and debugging. | 3784 | MIT | 78 | B |
+| [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | mcp-server | Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code,… | 7367 | ISC | 77 | B |
+| [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | mcp-server | TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to… | 7191 | MIT | 77 | B |
 | [uxKero/anydesign](https://github.com/uxKero/anydesign) | skill | Claude skill that analyzes images, websites, and Figma files and generates a structured design.md with token… | 272 | MIT | 73 | B |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | skill | Huashu Design 3.4 · 在 agent 里打一句话,拿回能交付的设计:网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 ·… | 33122 | MIT | 71 | B |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | skill | Huashu Design 3.4 · 在 agent 里打一句话,拿回能交付的设计:网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 ·… | 33156 | MIT | 71 | B |
 
 <details>
 <summary>GLips/Figma-Context-MCP · A</summary>
@@ -43,7 +43,7 @@ The design vocabulary for your coding agent. Steer with polish and bolder, revie
 - License: Apache-2.0 (allowed)
 - Claude Code: native, Codex: native
 - Limitations: Review changes before accepting them. Limited coverage: fewer than 25% of relevant files inspected.. File analysis limit reached. Some content was not inspected.. Executable code in excluded directories was not fully inspected.. Some files or tree entries were unavailable or truncated.. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at 9675a0585dc029209807bc9cf8ae61a3a0999ca2
+- Review: static review only — not executed at a4c486206b5f17c7aab885bc314046352c62877a
 
 </details>
 
@@ -153,14 +153,14 @@ Huashu Design 3.4 · 在 agent 里打一句话,拿回能交付的设计:网页 /
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | application | Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes.… | 4402 | MIT | 83 | A |
-| [motiondivision/motion-vue](https://github.com/motiondivision/motion-vue) | library | Motion for Vue | 2242 | MIT | 79 | B |
-| [danielpetho/fancy](https://github.com/danielpetho/fancy) | library | unknown | 3404 | MIT | 72 | B |
+| [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | application | Extract the design system from any website in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind… | 4410 | MIT | 83 | A |
+| [motiondivision/motion-vue](https://github.com/motiondivision/motion-vue) | library | Motion for Vue | 2243 | MIT | 79 | B |
+| [danielpetho/fancy](https://github.com/danielpetho/fancy) | library | unknown | 3407 | MIT | 72 | B |
 
 <details>
 <summary>dembrandt/dembrandt · A</summary>
 
-Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.
+Extract the design system from any website in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.
 
 - Useful for: Extract the visible design system of a website
 - Example: Compare a client site with its brand guide
@@ -170,7 +170,7 @@ Extract any website's design system in one command: DESIGN.md, design tokens, sh
 - License: MIT (allowed)
 - Claude Code: native, Codex: via-mcp
 - Limitations: Do not copy a protected identity. Not all executable files were read.. Partial repository coverage.
-- Review: static review only — not executed at d3590009a52be5d92ca84f0838e4db7b2606b9f9
+- Review: static review only — not executed at 52330a8cbcb3d248e664841e7822885649f18977
 
 </details>
 

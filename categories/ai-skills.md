@@ -4,11 +4,11 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | mcp-server | Playwright MCP server | 41732 | Apache-2.0 | 80 | A |
-| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | skill | ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and… | 17325 | MIT | 77 | B |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | skill | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54… | 85048 | MIT | 76 | B |
-| [upstash/context7](https://github.com/upstash/context7) | mcp-server | Context7 Platform -- Up-to-date docs for AI agents | 67231 | MIT | 76 | B |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skill | Production-grade engineering skills for AI coding agents. | 127764 | MIT | 70 | B |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | mcp-server | Playwright MCP server | 41768 | Apache-2.0 | 80 | A |
+| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | skill | ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and… | 17349 | MIT | 77 | B |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | skill | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54… | 85157 | MIT | 76 | B |
+| [upstash/context7](https://github.com/upstash/context7) | mcp-server | Context7 Platform -- Up-to-date docs for AI agents | 67279 | MIT | 76 | B |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | skill | Production-grade engineering skills for AI coding agents. | 127985 | MIT | 70 | B |
 
 <details>
 <summary>microsoft/playwright-mcp · A</summary>
@@ -23,7 +23,7 @@ Playwright MCP server
 - License: Apache-2.0 (allowed)
 - Claude Code: native, Codex: native
 - Limitations: A browser agent can act on signed-in pages. Use a separate profile
-- Review: static review only — not executed at 75f4181ec2bb2517c8483f28540f4d7805a589e8
+- Review: static review only — not executed at 9e479f69ec6e5f3e1a7a99fcb620edef1e715ffe
 
 </details>
 

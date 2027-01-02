@@ -4,10 +4,10 @@
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [browser-use/video-use](https://github.com/browser-use/video-use) | skill | Edit videos with coding agents | 32968 | MIT | 81 | A |
-| [nexu-io/html-video](https://github.com/nexu-io/html-video) | skill | Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS data into real MP4s with… | 5096 | Apache-2.0 | 78 | B |
+| [browser-use/video-use](https://github.com/browser-use/video-use) | skill | Edit videos with coding agents | 33015 | MIT | 81 | A |
+| [nexu-io/html-video](https://github.com/nexu-io/html-video) | skill | Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS data into real MP4s with… | 5095 | Apache-2.0 | 78 | B |
 | [Fannovel16/ComfyUI-Frame-Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | plugin | A custom node set for Video Frame Interpolation in ComfyUI. | 1113 | MIT | 75 | B |
-| [numz/ComfyUI-SeedVR2\_VideoUpscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) | plugin | Official SeedVR2 Video Upscaler for ComfyUI | 3056 | Apache-2.0 | 74 | B |
+| [numz/ComfyUI-SeedVR2\_VideoUpscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) | plugin | Official SeedVR2 Video Upscaler for ComfyUI | 3059 | Apache-2.0 | 74 | B |
 
 <details>
 <summary>browser-use/video-use · A</summary>
@@ -81,16 +81,16 @@ Official SeedVR2 Video Upscaler for ComfyUI
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | library | Official repository for LTX-Video | 11927 | Apache-2.0 | 79 | B |
+| [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | library | Official repository for LTX-Video | 11933 | Apache-2.0 | 79 | B |
 | [eugeneware/ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) | library | ffmpeg static binaries for Mac OSX and Linux and Windows | 1420 | GPL-3.0 | 79 | B |
-| [mifi/editly](https://github.com/mifi/editly) | library | Slick, declarative command line video editing API | 5693 | MIT | 78 | B |
-| [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | library | More practical frame interpolation approach. | 1122 | MIT | 77 | B |
-| [DepthAnything/Video-Depth-Anything](https://github.com/DepthAnything/Video-Depth-Anything) | research | CVPR 2025 Highlight Video Depth Anything: Consistent Depth Estimation for Super-Long Videos | 2428 | Apache-2.0 | 73 | B |
-| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | application | The swiss army knife of lossless video/audio editing | 47874 | GPL-2.0 | 71 | B |
-| [Zulko/moviepy](https://github.com/Zulko/moviepy) | library | Video editing with Python | 15482 | MIT | 71 | B |
-| [hzwer/ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | research | ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation | 5844 | MIT | 71 | B |
-| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | application | A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II,… | 23371 | AGPL-3.0 | 70 | B |
-| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | library | Wan: Open and Advanced Large-Scale Video Generative Models | 21862 | Apache-2.0 | 70 | B |
+| [mifi/editly](https://github.com/mifi/editly) | library | Slick, declarative command line video editing API | 5696 | MIT | 78 | B |
+| [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | library | More practical frame interpolation approach. | 1127 | MIT | 77 | B |
+| [DepthAnything/Video-Depth-Anything](https://github.com/DepthAnything/Video-Depth-Anything) | research | CVPR 2025 Highlight Video Depth Anything: Consistent Depth Estimation for Super-Long Videos | 2429 | Apache-2.0 | 73 | B |
+| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | application | The swiss army knife of lossless video/audio editing | 47921 | GPL-2.0 | 71 | B |
+| [Zulko/moviepy](https://github.com/Zulko/moviepy) | library | Video editing with Python | 15491 | MIT | 71 | B |
+| [hzwer/ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | research | ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation | 5853 | MIT | 71 | B |
+| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | application | A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II,… | 23389 | AGPL-3.0 | 70 | B |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | library | Wan: Open and Advanced Large-Scale Video Generative Models | 21984 | Apache-2.0 | 70 | B |
 
 <details>
 <summary>Lightricks/LTX-Video · B</summary>
@@ -156,7 +156,7 @@ More practical frame interpolation approach.
 - License: MIT (allowed)
 - Claude Code: as-tool, Codex: as-tool
 - Limitations: Artefacts can appear on fine lines and fast movement
-- Review: static review only — not executed at 0ad9b77d61b63121219e605f0c00649ad05aeab0
+- Review: static review only — not executed at 80a544508a7f61a944821c378d911267550d1e16
 
 </details>
 

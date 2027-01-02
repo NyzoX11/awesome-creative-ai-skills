@@ -8,14 +8,14 @@ Nothing listed yet.
 
 | Repository | Kind | Description | Stars | License | Score | Rank |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| [playcanvas/splat-transform](https://github.com/playcanvas/splat-transform) | library | CLI tool and library for 3D Gaussian splat processing and conversion | 1494 | MIT | 79 | B |
-| [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2) | research | NeurIPS 2024 Depth Anything V2. A More Capable Foundation Model for Monocular Depth Estimation | 9454 | Apache-2.0 | 74 | B |
-| [manycoretech/aholo-viewer](https://github.com/manycoretech/aholo-viewer) | library | A high performance 3DGS renderer | 1200 | MIT | 74 | B |
-| [nvpro-samples/vk\_gaussian\_splatting](https://github.com/nvpro-samples/vk_gaussian_splatting) | application | Advanced viewer implementing several rendering methods for 3D gaussians using Vulkan API | 542 | Apache-2.0 | 73 | B |
-| [ArthurBrussee/brush](https://github.com/ArthurBrussee/brush) | application | 3D Reconstruction for all | 5634 | Apache-2.0 | 72 | B |
-| [nianticlabs/spz](https://github.com/nianticlabs/spz) | library | File format for 3D Gaussian splats. About 10x smaller than the PLY equivalent with virtually no perceptible… | 966 | MIT | 72 | B |
-| [sparkjsdev/spark](https://github.com/sparkjsdev/spark) | library | :sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js | 4300 | MIT | 71 | B |
-| [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat) | application | A local desktop app that turns videos and images into 3D Gaussian Splats in one click. | 3021 | Apache-2.0 | 71 | B |
+| [playcanvas/splat-transform](https://github.com/playcanvas/splat-transform) | library | CLI tool and library for 3D Gaussian splat processing and conversion | 1496 | MIT | 79 | B |
+| [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2) | research | NeurIPS 2024 Depth Anything V2. A More Capable Foundation Model for Monocular Depth Estimation | 9460 | Apache-2.0 | 74 | B |
+| [manycoretech/aholo-viewer](https://github.com/manycoretech/aholo-viewer) | library | A high performance 3DGS renderer | 1204 | MIT | 74 | B |
+| [nvpro-samples/vk\_gaussian\_splatting](https://github.com/nvpro-samples/vk_gaussian_splatting) | application | Advanced viewer implementing several rendering methods for 3D gaussians using Vulkan API | 543 | Apache-2.0 | 73 | B |
+| [ArthurBrussee/brush](https://github.com/ArthurBrussee/brush) | application | 3D Reconstruction for all | 5637 | Apache-2.0 | 72 | B |
+| [nianticlabs/spz](https://github.com/nianticlabs/spz) | library | File format for 3D Gaussian splats. About 10x smaller than the PLY equivalent with virtually no perceptible… | 967 | MIT | 72 | B |
+| [sparkjsdev/spark](https://github.com/sparkjsdev/spark) | library | :sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js | 4315 | MIT | 71 | B |
+| [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat) | application | A local desktop app that turns videos and images into 3D Gaussian Splats in one click. | 3025 | Apache-2.0 | 71 | B |
 
 <details>
 <summary>playcanvas/splat-transform · B</summary>

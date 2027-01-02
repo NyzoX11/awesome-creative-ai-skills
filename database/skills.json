@@ -1,6 +1,6 @@
 {
   "count": 120,
-  "generatedAt": "2027-01-01T11:36:54.867Z",
+  "generatedAt": "2027-01-02T10:44:20.336Z",
   "resources": [
     {
       "author": "darkroomengineering",
@@ -44,7 +44,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 18127,
+      "stars": 18142,
       "technologies": [
         "TypeScript",
         "react",
@@ -100,7 +100,7 @@
         "web-development",
         "ai-skills"
       ],
-      "stars": 16522,
+      "stars": 16524,
       "technologies": [
         "TypeScript",
         "typescript",
@@ -155,7 +155,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 2048,
+      "stars": 2054,
       "technologies": [
         "TypeScript",
         "threejs",
@@ -215,7 +215,7 @@
         "ai-skills",
         "photorealism"
       ],
-      "stars": 1862,
+      "stars": 2022,
       "technologies": [
         "Rust",
         "blender",
@@ -271,7 +271,7 @@
       "secondaryCategories": [
         "real-estate-video"
       ],
-      "stars": 2531,
+      "stars": 2544,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -325,7 +325,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 1231,
+      "stars": 1233,
       "technologies": [
         "TypeScript",
         "webgl",
@@ -356,7 +356,7 @@
       "example": "Run it in browser tests before delivery",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2026-12-30T13:49:14Z",
+      "lastUpdate": "2027-01-01T12:51:16Z",
       "license": "MPL-2.0",
       "limitations": [
         "Automatic checks find only part of accessibility problems",
@@ -379,7 +379,7 @@
         "utility": 18
       },
       "secondaryCategories": [],
-      "stars": 8108,
+      "stars": 8111,
       "technologies": [
         "HTML",
         "accessibility",
@@ -431,7 +431,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 4622,
+      "stars": 4623,
       "technologies": [
         "JavaScript",
         "accessibility",
@@ -452,17 +452,17 @@
         "Static inspection of 78 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "d3590009a52be5d92ca84f0838e4db7b2606b9f9",
+      "commitSha": "52330a8cbcb3d248e664841e7822885649f18977",
       "compatibility": {
         "claudeCode": "native",
         "codex": "via-mcp"
       },
       "costs": "API key mentioned",
-      "description": "Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
+      "description": "Extract the design system from any website in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
       "example": "Compare a client site with its brand guide",
       "hardware": "unknown",
       "kind": "application",
-      "lastUpdate": "2026-12-31T16:37:56Z",
+      "lastUpdate": "2027-01-02T00:38:53Z",
       "license": "MIT",
       "limitations": [
         "Do not copy a protected identity",
@@ -471,7 +471,7 @@
       ],
       "name": "dembrandt",
       "rank": "A",
-      "reviewType": "editor-reviewed",
+      "reviewType": "editor-selected",
       "score": 83,
       "scoreBreakdown": {
         "documentation": 5,
@@ -486,7 +486,7 @@
         "ai-skills",
         "web-development"
       ],
-      "stars": 4402,
+      "stars": 4410,
       "technologies": [
         "TypeScript",
         "claude code",
@@ -501,7 +501,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/dembrandt/dembrandt",
       "usefulFor": "Extract the visible design system of a website",
-      "verifiedAt": "2026-12-31T17:29:21.183Z"
+      "verifiedAt": "2027-01-02T10:41:29.000Z"
     },
     {
       "author": "garmeeh",
@@ -543,7 +543,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 8555,
+      "stars": 8556,
       "technologies": [
         "TypeScript",
         "react",
@@ -597,7 +597,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 571,
+      "stars": 572,
       "technologies": [
         "Python",
         "motion design",
@@ -651,7 +651,7 @@
         "utility": 17
       },
       "secondaryCategories": [],
-      "stars": 32968,
+      "stars": 33015,
       "technologies": [
         "Python",
         "video",
@@ -702,7 +702,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 8734,
+      "stars": 8735,
       "technologies": [
         "JavaScript",
         "node"
@@ -751,7 +751,7 @@
         "web-development",
         "ai-skills"
       ],
-      "stars": 1882,
+      "stars": 1901,
       "technologies": [
         "TypeScript",
         "svg animation",
@@ -775,7 +775,7 @@
         "Static inspection of 44 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "75f4181ec2bb2517c8483f28540f4d7805a589e8",
+      "commitSha": "9e479f69ec6e5f3e1a7a99fcb620edef1e715ffe",
       "compatibility": {
         "claudeCode": "native",
         "codex": "native"
@@ -785,7 +785,7 @@
       "example": "Ask the agent to open your local site at 390 px and report layout problems",
       "hardware": "unknown",
       "kind": "mcp-server",
-      "lastUpdate": "2026-12-28T21:48:33Z",
+      "lastUpdate": "2027-01-01T23:34:25Z",
       "license": "Apache-2.0",
       "limitations": [
         "A browser agent can act on signed-in pages",
@@ -793,7 +793,7 @@
       ],
       "name": "playwright-mcp",
       "rank": "A",
-      "reviewType": "editor-reviewed",
+      "reviewType": "editor-selected",
       "score": 80,
       "scoreBreakdown": {
         "documentation": 5,
@@ -805,7 +805,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 41732,
+      "stars": 41768,
       "technologies": [
         "TypeScript",
         "mcp server",
@@ -815,7 +815,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/microsoft/playwright-mcp",
       "usefulFor": "Let an agent open pages, click through a site and check a real browser result",
-      "verifiedAt": "2026-12-31T17:29:47.362Z"
+      "verifiedAt": "2027-01-02T10:41:15.150Z"
     },
     {
       "author": "lovell",
@@ -836,7 +836,7 @@
       "example": "Generate responsive images at build time",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2026-12-31T17:32:05Z",
+      "lastUpdate": "2027-01-01T14:27:39Z",
       "license": "Apache-2.0",
       "limitations": [
         "Installs native binaries",
@@ -910,7 +910,7 @@
         "ai-skills",
         "video-production"
       ],
-      "stars": 17139,
+      "stars": 17490,
       "technologies": [
         "TypeScript",
         "motion design",
@@ -969,7 +969,7 @@
         "photorealism",
         "architecture"
       ],
-      "stars": 8753,
+      "stars": 8912,
       "technologies": [
         "Python",
         "claude code",
@@ -1032,7 +1032,7 @@
         "motion-design",
         "architecture"
       ],
-      "stars": 6846,
+      "stars": 6865,
       "technologies": [
         "JavaScript",
         "claude code",
@@ -1093,7 +1093,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 5372,
+      "stars": 5406,
       "technologies": [
         "motion design",
         "lottie",
@@ -1150,7 +1150,7 @@
         "ai-skills",
         "video-production"
       ],
-      "stars": 2849,
+      "stars": 2852,
       "technologies": [
         "Python",
         "motion design",
@@ -1208,7 +1208,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 2276,
+      "stars": 2292,
       "technologies": [
         "TypeScript",
         "typescript",
@@ -1260,7 +1260,7 @@
       "secondaryCategories": [
         "motion-design"
       ],
-      "stars": 1660,
+      "stars": 1679,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -1312,7 +1312,7 @@
         "utility": 15
       },
       "secondaryCategories": [],
-      "stars": 405,
+      "stars": 406,
       "technologies": [
         "Python",
         "blender",
@@ -1335,7 +1335,7 @@
         "Static inspection of 80 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "9675a0585dc029209807bc9cf8ae61a3a0999ca2",
+      "commitSha": "a4c486206b5f17c7aab885bc314046352c62877a",
       "compatibility": {
         "claudeCode": "native",
         "codex": "native"
@@ -1345,7 +1345,7 @@
       "example": "Run a critique before delivering a page",
       "hardware": "unknown",
       "kind": "skill",
-      "lastUpdate": "2027-01-01T10:01:53Z",
+      "lastUpdate": "2027-01-02T07:19:19Z",
       "license": "Apache-2.0",
       "limitations": [
         "Review changes before accepting them",
@@ -1372,7 +1372,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 134857,
+      "stars": 135271,
       "technologies": [
         "Rust",
         "agent skills",
@@ -1382,7 +1382,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/pbakaus/impeccable",
       "usefulFor": "Critique, polish and check interfaces made with an agent",
-      "verifiedAt": "2027-01-01T11:32:58.672Z"
+      "verifiedAt": "2027-01-02T10:41:25.040Z"
     },
     {
       "author": "ChromeDevTools",
@@ -1429,7 +1429,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 65083,
+      "stars": 65149,
       "technologies": [
         "TypeScript",
         "mcp server",
@@ -1480,7 +1480,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 36164,
+      "stars": 36460,
       "technologies": [
         "JavaScript",
         "claude skill"
@@ -1532,7 +1532,7 @@
         "web-development",
         "motion-design"
       ],
-      "stars": 34838,
+      "stars": 34878,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -1586,7 +1586,7 @@
         "utility": 15
       },
       "secondaryCategories": [],
-      "stars": 11927,
+      "stars": 11933,
       "technologies": [
         "Python",
         "video generation",
@@ -1610,7 +1610,7 @@
         "Static inspection of 80 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "10fbe3628ea2ae05e7761f3bcbaef4989ad64e3d",
+      "commitSha": "0fe33ddae1d0ffd8ac7e0f8cedf6bb3a14d6a970",
       "compatibility": {
         "claudeCode": "native",
         "codex": "native"
@@ -1620,7 +1620,7 @@
       "example": "Browse the asset section before modelling furniture",
       "hardware": "CUDA",
       "kind": "collection",
-      "lastUpdate": "2026-12-31T11:25:26Z",
+      "lastUpdate": "2027-01-01T11:38:10Z",
       "license": "CC0-1.0",
       "limitations": [
         "Linked projects were not reviewed here",
@@ -1631,7 +1631,7 @@
       ],
       "name": "awesome-blender",
       "rank": "B",
-      "reviewType": "editor-reviewed",
+      "reviewType": "editor-selected",
       "score": 79,
       "scoreBreakdown": {
         "documentation": 5,
@@ -1645,7 +1645,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 8271,
+      "stars": 8286,
       "technologies": [
         "TypeScript",
         "blender",
@@ -1662,7 +1662,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/agmmnn/awesome-blender",
       "usefulFor": "Find Blender add-ons, assets, tutorials and AI tools in one directory",
-      "verifiedAt": "2026-12-31T17:23:58.828Z"
+      "verifiedAt": "2027-01-02T10:40:49.120Z"
     },
     {
       "author": "bangtutorial",
@@ -1708,7 +1708,7 @@
         "ai-skills",
         "video-production"
       ],
-      "stars": 4119,
+      "stars": 4135,
       "technologies": [
         "HTML",
         "motion graphics",
@@ -1767,7 +1767,7 @@
       "secondaryCategories": [
         "motion-design"
       ],
-      "stars": 2242,
+      "stars": 2243,
       "technologies": [
         "TypeScript",
         "framer motion",
@@ -1821,7 +1821,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 1494,
+      "stars": 1496,
       "technologies": [
         "TypeScript",
         "gaussian splatting",
@@ -1876,7 +1876,7 @@
       "secondaryCategories": [
         "ui-ux"
       ],
-      "stars": 1465,
+      "stars": 1466,
       "technologies": [
         "Astro",
         "landing page",
@@ -1983,7 +1983,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 1210,
+      "stars": 1211,
       "technologies": [
         "C++",
         "unreal engine",
@@ -2038,7 +2038,7 @@
         "video-production",
         "ai-skills"
       ],
-      "stars": 661,
+      "stars": 663,
       "technologies": [
         "JavaScript",
         "motion design",
@@ -2100,7 +2100,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 585,
+      "stars": 597,
       "technologies": [
         "TypeScript",
         "motion graphics",
@@ -2157,7 +2157,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 155,
+      "stars": 156,
       "technologies": [
         "Python",
         "unreal engine",
@@ -2208,7 +2208,7 @@
       "secondaryCategories": [
         "motion-design"
       ],
-      "stars": 20860,
+      "stars": 20935,
       "technologies": [
         "gsap",
         "animation",
@@ -2257,7 +2257,7 @@
         "utility": 15
       },
       "secondaryCategories": [],
-      "stars": 5693,
+      "stars": 5696,
       "technologies": [
         "TypeScript",
         "ffmpeg",
@@ -2309,7 +2309,7 @@
         "utility": 15
       },
       "secondaryCategories": [],
-      "stars": 5096,
+      "stars": 5095,
       "technologies": [
         "HTML",
         "ffmpeg",
@@ -2366,7 +2366,7 @@
         "utility": 15
       },
       "secondaryCategories": [],
-      "stars": 3779,
+      "stars": 3784,
       "technologies": [
         "TypeScript",
         "design system",
@@ -2421,7 +2421,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 1632,
+      "stars": 1649,
       "technologies": [
         "GLSL",
         "webgl",
@@ -2479,7 +2479,7 @@
       "secondaryCategories": [
         "video-production"
       ],
-      "stars": 1623,
+      "stars": 1626,
       "technologies": [
         "Python",
         "image-to-video",
@@ -2585,7 +2585,7 @@
         "utility": 15
       },
       "secondaryCategories": [],
-      "stars": 1395,
+      "stars": 1398,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -2697,7 +2697,7 @@
         "video-production",
         "ai-skills"
       ],
-      "stars": 637,
+      "stars": 639,
       "technologies": [
         "JavaScript",
         "motion design",
@@ -2808,7 +2808,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 19027,
+      "stars": 19032,
       "technologies": [
         "CoffeeScript",
         "motion graphics",
@@ -2861,7 +2861,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 17325,
+      "stars": 17349,
       "technologies": [
         "JavaScript",
         "node",
@@ -2913,7 +2913,7 @@
         "ai-skills",
         "web-development"
       ],
-      "stars": 7347,
+      "stars": 7367,
       "technologies": [
         "TypeScript",
         "codex",
@@ -2973,7 +2973,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 7190,
+      "stars": 7191,
       "technologies": [
         "JavaScript",
         "claude code",
@@ -3108,7 +3108,7 @@
         "Static inspection of 25 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "0ad9b77d61b63121219e605f0c00649ad05aeab0",
+      "commitSha": "80a544508a7f61a944821c378d911267550d1e16",
       "compatibility": {
         "claudeCode": "as-tool",
         "codex": "as-tool"
@@ -3118,14 +3118,14 @@
       "example": "Raise a rendered tour from 30 to 60 fps",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2026-12-27T11:37:16Z",
+      "lastUpdate": "2027-01-01T20:03:39Z",
       "license": "MIT",
       "limitations": [
         "Artefacts can appear on fine lines and fast movement"
       ],
       "name": "Practical-RIFE",
       "rank": "B",
-      "reviewType": "editor-reviewed",
+      "reviewType": "editor-selected",
       "score": 77,
       "scoreBreakdown": {
         "documentation": 4,
@@ -3137,7 +3137,7 @@
         "utility": 17
       },
       "secondaryCategories": [],
-      "stars": 1122,
+      "stars": 1127,
       "technologies": [
         "Python",
         "frame interpolation",
@@ -3146,62 +3146,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/hzwer/Practical-RIFE",
       "usefulFor": "Create intermediate frames for smoother video",
-      "verifiedAt": "2026-12-31T17:29:58.193Z"
-    },
-    {
-      "author": "howseen-ai",
-      "category": "motion-design",
-      "checksPerformed": [
-        "Repository metadata",
-        "File inventory",
-        "Static inspection of 21 files"
-      ],
-      "commercialUse": "allowed",
-      "commitSha": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
-      "compatibility": {
-        "claudeCode": "native",
-        "codex": "native"
-      },
-      "costs": "unknown",
-      "description": "A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license.",
-      "example": "Ask for a short kinetic typography clip",
-      "hardware": "unknown",
-      "kind": "skill",
-      "lastUpdate": "2026-10-04T05:56:51Z",
-      "license": "MIT",
-      "limitations": [],
-      "name": "claude-motion-design",
-      "rank": "B",
-      "reviewType": "editor-reviewed",
-      "score": 77,
-      "scoreBreakdown": {
-        "documentation": 5,
-        "integration": 10,
-        "maintenance": 5,
-        "results": 14,
-        "security": 26,
-        "technical": 0,
-        "utility": 17
-      },
-      "secondaryCategories": [
-        "video-production",
-        "ai-skills"
-      ],
-      "stars": 994,
-      "technologies": [
-        "Python",
-        "motion design",
-        "remotion",
-        "after effects",
-        "ffmpeg",
-        "claude code",
-        "python",
-        "afterEffects"
-      ],
-      "testStatus": "static review only — not executed",
-      "url": "https://github.com/howseen-ai/claude-motion-design",
-      "usefulFor": "Motion design videos from HTML, Playwright and FFmpeg",
-      "verifiedAt": "2026-12-31T17:26:42.097Z"
+      "verifiedAt": "2027-01-02T10:40:59.529Z"
     },
     {
       "author": "Nyxera0x",
@@ -3244,7 +3189,7 @@
         "blender",
         "ai-skills"
       ],
-      "stars": 612,
+      "stars": 621,
       "technologies": [
         "Python",
         "blender",
@@ -3302,7 +3247,7 @@
         "ai-skills",
         "photorealism"
       ],
-      "stars": 306,
+      "stars": 314,
       "technologies": [
         "Python",
         "blender",
@@ -3331,7 +3276,7 @@
         "Static inspection of 80 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "03bdbeb1d6641eab9020d40098369f46f9dca4f5",
+      "commitSha": "682f7f87c52990b96ffba08aee4682dd13547528",
       "compatibility": {
         "claudeCode": "native",
         "codex": "native"
@@ -3341,7 +3286,7 @@
       "example": "Generate a layout from its JSON format",
       "hardware": "unknown",
       "kind": "application",
-      "lastUpdate": "2026-12-26T22:09:05Z",
+      "lastUpdate": "2027-01-01T16:43:47Z",
       "license": "MIT",
       "limitations": [
         "2D only",
@@ -3353,7 +3298,7 @@
       ],
       "name": "opencalque",
       "rank": "B",
-      "reviewType": "editor-reviewed",
+      "reviewType": "editor-selected",
       "score": 77,
       "scoreBreakdown": {
         "documentation": 5,
@@ -3368,7 +3313,7 @@
         "web-development",
         "ui-ux"
       ],
-      "stars": 213,
+      "stars": 214,
       "technologies": [
         "TypeScript",
         "floor plan",
@@ -3382,7 +3327,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/laurent512/opencalque",
       "usefulFor": "Draw floor plans in a simple editor and automate them from the command line",
-      "verifiedAt": "2026-12-31T17:25:45.450Z"
+      "verifiedAt": "2027-01-02T10:41:54.715Z"
     },
     {
       "author": "charlesdove977",
@@ -3450,7 +3395,7 @@
         "Static inspection of 79 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "8e277dbcc3cb2753c3f0354455338f68443e63f8",
+      "commitSha": "9e3d25c63d68a5ea920675164d574a1a7b495029",
       "compatibility": {
         "claudeCode": "native",
         "codex": "native"
@@ -3460,7 +3405,7 @@
       "example": "Build a dashboard or form quickly",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2027-01-01T09:36:10Z",
+      "lastUpdate": "2027-01-01T19:46:46Z",
       "license": "MIT",
       "limitations": [
         "Customise the style",
@@ -3487,7 +3432,7 @@
       "secondaryCategories": [
         "ui-ux"
       ],
-      "stars": 132202,
+      "stars": 132292,
       "technologies": [
         "TypeScript",
         "react",
@@ -3500,7 +3445,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/shadcn-ui/ui",
       "usefulFor": "Accessible components that you copy into your own project",
-      "verifiedAt": "2027-01-01T11:32:35.616Z"
+      "verifiedAt": "2027-01-02T10:41:04.075Z"
     },
     {
       "author": "cathrynlavery",
@@ -3521,7 +3466,7 @@
       "example": "Ask for a process diagram using your brand colours",
       "hardware": "unknown",
       "kind": "skill",
-      "lastUpdate": "2027-01-01T09:37:39Z",
+      "lastUpdate": "2027-01-01T20:30:42Z",
       "license": "MIT",
       "limitations": [
         "Limited coverage: fewer than 25% of relevant files inspected.",
@@ -3542,7 +3487,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 85048,
+      "stars": 85157,
       "technologies": [
         "HTML",
         "claude code",
@@ -3597,7 +3542,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 67231,
+      "stars": 67279,
       "technologies": [
         "TypeScript",
         "mcp server",
@@ -3627,7 +3572,7 @@
       "example": "Build a studio site or blog",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2027-01-01T04:47:14Z",
+      "lastUpdate": "2027-01-01T23:56:53Z",
       "license": "unknown",
       "limitations": [
         "Large project, only partly read",
@@ -3650,7 +3595,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 65137,
+      "stars": 65172,
       "technologies": [
         "TypeScript",
         "node"
@@ -3679,7 +3624,7 @@
       "example": "Animate a card opening into a page",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2026-12-31T11:35:33Z",
+      "lastUpdate": "2027-01-02T09:10:40Z",
       "license": "MIT",
       "limitations": [
         "Limited coverage: fewer than 25% of relevant files inspected.",
@@ -3702,7 +3647,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 38040,
+      "stars": 38094,
       "technologies": [
         "TypeScript",
         "react",
@@ -3757,7 +3702,7 @@
         "ai-skills",
         "web-development"
       ],
-      "stars": 1490,
+      "stars": 1493,
       "technologies": [
         "JavaScript",
         "motion graphics",
@@ -3774,6 +3719,61 @@
       "url": "https://github.com/DaxPerera/after-effects-mcp",
       "usefulFor": "Control After Effects compositions from an AI assistant",
       "verifiedAt": "2026-12-31T17:26:07.254Z"
+    },
+    {
+      "author": "howseen-ai",
+      "category": "motion-design",
+      "checksPerformed": [
+        "Repository metadata",
+        "File inventory",
+        "Static inspection of 21 files"
+      ],
+      "commercialUse": "allowed",
+      "commitSha": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+      "compatibility": {
+        "claudeCode": "native",
+        "codex": "native"
+      },
+      "costs": "unknown",
+      "description": "A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license.",
+      "example": "Ask for a short kinetic typography clip",
+      "hardware": "unknown",
+      "kind": "skill",
+      "lastUpdate": "2026-10-04T05:56:51Z",
+      "license": "MIT",
+      "limitations": [],
+      "name": "claude-motion-design",
+      "rank": "B",
+      "reviewType": "editor-reviewed",
+      "score": 76,
+      "scoreBreakdown": {
+        "documentation": 5,
+        "integration": 10,
+        "maintenance": 4,
+        "results": 14,
+        "security": 26,
+        "technical": 0,
+        "utility": 17
+      },
+      "secondaryCategories": [
+        "video-production",
+        "ai-skills"
+      ],
+      "stars": 998,
+      "technologies": [
+        "Python",
+        "motion design",
+        "remotion",
+        "after effects",
+        "ffmpeg",
+        "claude code",
+        "python",
+        "afterEffects"
+      ],
+      "testStatus": "static review only — not executed",
+      "url": "https://github.com/howseen-ai/claude-motion-design",
+      "usefulFor": "Motion design videos from HTML, Playwright and FFmpeg",
+      "verifiedAt": "2026-12-31T17:26:42.097Z"
     },
     {
       "author": "charmlinn",
@@ -3876,7 +3876,7 @@
         "web-development",
         "motion-design"
       ],
-      "stars": 33527,
+      "stars": 33594,
       "technologies": [
         "JavaScript",
         "gsap",
@@ -3926,7 +3926,7 @@
         "utility": 17
       },
       "secondaryCategories": [],
-      "stars": 5947,
+      "stars": 5985,
       "technologies": [
         "threejs",
         "node"
@@ -3981,7 +3981,7 @@
         "immersive-web",
         "ai-skills"
       ],
-      "stars": 4876,
+      "stars": 5149,
       "technologies": [
         "HTML",
         "motion graphics",
@@ -4037,7 +4037,7 @@
         "video-production",
         "ai-skills"
       ],
-      "stars": 1461,
+      "stars": 1478,
       "technologies": [
         "Python",
         "ffmpeg",
@@ -4148,7 +4148,7 @@
       "secondaryCategories": [
         "blender"
       ],
-      "stars": 657,
+      "stars": 658,
       "technologies": [
         "Python",
         "blender",
@@ -4251,7 +4251,7 @@
       "secondaryCategories": [
         "photorealism"
       ],
-      "stars": 369,
+      "stars": 370,
       "technologies": [
         "Python",
         "blender",
@@ -4311,7 +4311,7 @@
         "blender",
         "ai-skills"
       ],
-      "stars": 150,
+      "stars": 152,
       "technologies": [
         "Python",
         "floor plan",
@@ -4369,7 +4369,7 @@
         "photorealism",
         "ai-skills"
       ],
-      "stars": 59,
+      "stars": 60,
       "technologies": [
         "Python",
         "floor plan",
@@ -4429,7 +4429,7 @@
       "secondaryCategories": [
         "web-development"
       ],
-      "stars": 33576,
+      "stars": 33596,
       "technologies": [
         "JavaScript",
         "after effects",
@@ -4485,7 +4485,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 9454,
+      "stars": 9460,
       "technologies": [
         "Python",
         "python",
@@ -4536,7 +4536,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 8503,
+      "stars": 8508,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -4583,7 +4583,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 5911,
+      "stars": 5912,
       "technologies": [
         "JavaScript",
         "node",
@@ -4632,7 +4632,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 3386,
+      "stars": 3387,
       "technologies": [
         "Shell",
         "web performance",
@@ -4688,7 +4688,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 3056,
+      "stars": 3059,
       "technologies": [
         "Python",
         "video",
@@ -4796,7 +4796,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 1200,
+      "stars": 1204,
       "technologies": [
         "C++",
         "gaussian splatting",
@@ -4916,7 +4916,7 @@
         "architecture",
         "video-production"
       ],
-      "stars": 157,
+      "stars": 158,
       "technologies": [
         "Python",
         "real estate",
@@ -4976,7 +4976,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 2428,
+      "stars": 2429,
       "technologies": [
         "Python",
         "video",
@@ -5027,7 +5027,7 @@
         "utility": 12
       },
       "secondaryCategories": [],
-      "stars": 542,
+      "stars": 543,
       "technologies": [
         "C++",
         "gaussian splatting",
@@ -5197,7 +5197,7 @@
         "ai-skills",
         "video-production"
       ],
-      "stars": 30209,
+      "stars": 30344,
       "technologies": [
         "TypeScript",
         "motion design",
@@ -5255,7 +5255,7 @@
         "utility": 17
       },
       "secondaryCategories": [],
-      "stars": 5634,
+      "stars": 5637,
       "technologies": [
         "Rust",
         "gaussian splatting",
@@ -5361,7 +5361,7 @@
       "secondaryCategories": [
         "motion-design"
       ],
-      "stars": 3404,
+      "stars": 3407,
       "technologies": [
         "TypeScript",
         "ui components",
@@ -5415,7 +5415,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 966,
+      "stars": 967,
       "technologies": [
         "C++",
         "gaussian splatting",
@@ -5469,7 +5469,7 @@
       "secondaryCategories": [
         "immersive-web"
       ],
-      "stars": 445,
+      "stars": 446,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -5521,7 +5521,7 @@
         "utility": 17
       },
       "secondaryCategories": [],
-      "stars": 47874,
+      "stars": 47921,
       "technologies": [
         "TypeScript",
         "ffmpeg",
@@ -5577,7 +5577,7 @@
         "ai-skills",
         "motion-design"
       ],
-      "stars": 33122,
+      "stars": 33156,
       "technologies": [
         "HTML",
         "claude code",
@@ -5602,7 +5602,7 @@
         "Static inspection of 80 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "11ed667aed7fac2b164424ca14dd398e29005611",
+      "commitSha": "b2908d6a68e509f32ff4409fba392b5987d9de4a",
       "compatibility": {
         "claudeCode": "native",
         "codex": "native"
@@ -5612,7 +5612,7 @@
       "example": "Start the editor locally and draw a small house",
       "hardware": "unknown",
       "kind": "application",
-      "lastUpdate": "2027-01-01T07:42:29Z",
+      "lastUpdate": "2027-01-02T05:53:15Z",
       "license": "MIT",
       "limitations": [
         "Large project, only partly read",
@@ -5637,7 +5637,7 @@
         "immersive-web",
         "ai-skills"
       ],
-      "stars": 27153,
+      "stars": 27180,
       "technologies": [
         "TypeScript",
         "floor plan",
@@ -5657,7 +5657,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/pascalorg/editor",
       "usefulFor": "Model buildings in 3D in the browser, with support for agents and scans",
-      "verifiedAt": "2027-01-01T11:32:53.881Z"
+      "verifiedAt": "2027-01-02T10:41:21.336Z"
     },
     {
       "author": "Zulko",
@@ -5702,7 +5702,7 @@
       "secondaryCategories": [
         "motion-design"
       ],
-      "stars": 15482,
+      "stars": 15491,
       "technologies": [
         "Python",
         "video editing",
@@ -5753,7 +5753,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 5844,
+      "stars": 5853,
       "technologies": [
         "Python",
         "frame interpolation",
@@ -5809,7 +5809,7 @@
       "secondaryCategories": [
         "immersive-web"
       ],
-      "stars": 4300,
+      "stars": 4315,
       "technologies": [
         "TypeScript",
         "three.js",
@@ -5862,7 +5862,7 @@
         "utility": 15
       },
       "secondaryCategories": [],
-      "stars": 3021,
+      "stars": 3025,
       "technologies": [
         "Rust",
         "gaussian splatting",
@@ -5968,7 +5968,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 127764,
+      "stars": 127985,
       "technologies": [
         "JavaScript",
         "claude code",
@@ -5991,7 +5991,7 @@
         "Static inspection of 80 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "867d8934b75c9e68930372dff6af028aa9ebd692",
+      "commitSha": "e5818d3ff50205a00d48da9951022c62928746dc",
       "compatibility": {
         "claudeCode": "native",
         "codex": "native"
@@ -6001,7 +6001,7 @@
       "example": "Turn a short script into a captioned clip",
       "hardware": "unknown",
       "kind": "application",
-      "lastUpdate": "2027-01-01T11:32:13Z",
+      "lastUpdate": "2027-01-02T10:38:47Z",
       "license": "Apache-2.0",
       "limitations": [
         "Very large project, only partly read",
@@ -6032,7 +6032,7 @@
         "immersive-web",
         "photorealism"
       ],
-      "stars": 117875,
+      "stars": 118504,
       "technologies": [
         "TypeScript",
         "ffmpeg",
@@ -6054,7 +6054,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/heygen-com/hyperframes",
       "usefulFor": "Write HTML and render it as MP4 with an agent",
-      "verifiedAt": "2027-01-01T11:33:10.691Z"
+      "verifiedAt": "2027-01-02T10:41:35.044Z"
     },
     {
       "author": "tailwindlabs",
@@ -6065,7 +6065,7 @@
         "Static inspection of 80 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "4a74dde2ee972de7f58548ac6f8b626ffc19f002",
+      "commitSha": "8a3dafaf06e170d6c14ae795f2f569bd4c1b8c37",
       "compatibility": {
         "claudeCode": "as-tool",
         "codex": "as-tool"
@@ -6075,7 +6075,7 @@
       "example": "Set up a small design system",
       "hardware": "unknown",
       "kind": "library",
-      "lastUpdate": "2026-12-09T17:44:28Z",
+      "lastUpdate": "2027-01-02T00:52:04Z",
       "license": "MIT",
       "limitations": [
         "Limited coverage: fewer than 25% of relevant files inspected.",
@@ -6085,7 +6085,7 @@
       ],
       "name": "tailwindcss",
       "rank": "B",
-      "reviewType": "editor-reviewed",
+      "reviewType": "editor-selected",
       "score": 70,
       "scoreBreakdown": {
         "documentation": 1,
@@ -6097,7 +6097,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 99442,
+      "stars": 99466,
       "technologies": [
         "TypeScript",
         "node"
@@ -6105,7 +6105,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/tailwindlabs/tailwindcss",
       "usefulFor": "Utility classes for building custom interfaces",
-      "verifiedAt": "2026-12-31T17:28:04.657Z"
+      "verifiedAt": "2027-01-02T10:40:41.837Z"
     },
     {
       "author": "ahujasid",
@@ -6152,7 +6152,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 42988,
+      "stars": 43190,
       "technologies": [
         "Python",
         "blender",
@@ -6175,7 +6175,7 @@
         "Static inspection of 75 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "77734527d02c67c4b0c9d88f8a553ef12b1886d4",
+      "commitSha": "9f9b2add49b3b5071045ae5ececb4483533b592e",
       "compatibility": {
         "claudeCode": "as-tool",
         "codex": "as-tool"
@@ -6185,7 +6185,7 @@
       "example": "Create an adaptable pattern with nodes",
       "hardware": "unknown",
       "kind": "application",
-      "lastUpdate": "2027-01-01T11:13:30Z",
+      "lastUpdate": "2027-01-01T18:16:11Z",
       "license": "Apache-2.0",
       "limitations": [
         "Limited coverage: fewer than 25% of relevant files inspected.",
@@ -6206,7 +6206,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 28519,
+      "stars": 28560,
       "technologies": [
         "Rust",
         "motion design",
@@ -6217,7 +6217,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/GraphiteEditor/Graphite",
       "usefulFor": "Vector graphics and procedural design editor",
-      "verifiedAt": "2027-01-01T11:32:21.783Z"
+      "verifiedAt": "2027-01-02T10:40:54.638Z"
     },
     {
       "author": "k4yt3x",
@@ -6259,7 +6259,7 @@
         "utility": 18
       },
       "secondaryCategories": [],
-      "stars": 23371,
+      "stars": 23389,
       "technologies": [
         "C++",
         "super resolution",
@@ -6311,7 +6311,7 @@
         "utility": 13
       },
       "secondaryCategories": [],
-      "stars": 21862,
+      "stars": 21984,
       "technologies": [
         "Python",
         "video generation",
@@ -6368,7 +6368,7 @@
         "photorealism",
         "web-development"
       ],
-      "stars": 17702,
+      "stars": 17719,
       "technologies": [
         "JavaScript",
         "webgl",
@@ -6428,7 +6428,7 @@
       "secondaryCategories": [
         "ai-skills"
       ],
-      "stars": 10599,
+      "stars": 10712,
       "technologies": [
         "TypeScript",
         "blender",
@@ -6486,7 +6486,7 @@
         "utility": 14
       },
       "secondaryCategories": [],
-      "stars": 3774,
+      "stars": 3807,
       "technologies": [
         "GLSL",
         "webgl",
@@ -6544,7 +6544,7 @@
         "utility": 16
       },
       "secondaryCategories": [],
-      "stars": 1842,
+      "stars": 1845,
       "technologies": [
         "Python",
         "blender",
@@ -6567,7 +6567,7 @@
         "Static inspection of 80 files"
       ],
       "commercialUse": "allowed",
-      "commitSha": "816533d9efd13166e04091cb01e8aa7dcc42abfa",
+      "commitSha": "08305a7d954fcd750c43d3030ece6ce04b72dc12",
       "compatibility": {
         "claudeCode": "native",
         "codex": "native"
@@ -6577,7 +6577,7 @@
       "example": "Describe a two-room flat and export SVG or DXF",
       "hardware": "unknown",
       "kind": "skill",
-      "lastUpdate": "2027-01-01T11:30:26Z",
+      "lastUpdate": "2027-01-02T10:40:04Z",
       "license": "MIT",
       "limitations": [
         "Early-stage format",
@@ -6602,7 +6602,7 @@
         "ai-skills",
         "web-development"
       ],
-      "stars": 496,
+      "stars": 497,
       "technologies": [
         "TypeScript",
         "floor plan",
@@ -6617,7 +6617,7 @@
       "testStatus": "static review only — not executed",
       "url": "https://github.com/ChanMeng666/archlang",
       "usefulFor": "Write a floor plan as text and get exact drawings with error checks",
-      "verifiedAt": "2027-01-01T11:33:25.634Z"
+      "verifiedAt": "2027-01-02T10:41:45.528Z"
     },
     {
       "author": "neonwatty",
